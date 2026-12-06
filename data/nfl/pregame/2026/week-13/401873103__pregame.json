@@ -1,0 +1,5498 @@
+{
+  "schemaVersion": 1,
+  "snapshotKind": "pregame",
+  "capturedAt": "2026-12-06T13:38:16.433Z",
+  "fetchedAt": "2026-12-06T13:38:16.319Z",
+  "kickoffAt": "2026-12-06T21:05Z",
+  "sourceUrl": "https://migobetting.vercel.app/api/nfl?eventId=401873103",
+  "workflowGitSha": "8d4356485b2ade66e6f8b41a858ad7d5bb7860d6",
+  "productionModelVersion": "migo-nfl-prop-research-v1+nflverse-usage-v2",
+  "game": {
+    "id": "401873103",
+    "kickoff": "2026-12-06T21:05Z",
+    "home": {
+      "id": "7",
+      "name": "Denver Broncos",
+      "abbreviation": "DEN",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+      "record": "8-3",
+      "score": 0
+    },
+    "away": {
+      "id": "15",
+      "name": "Miami Dolphins",
+      "abbreviation": "MIA",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+      "record": "1-10",
+      "score": 0
+    },
+    "status": "scheduled",
+    "week": 13,
+    "season": 2026,
+    "statusLabel": "12/6 - 4:05 PM EST",
+    "spreadDetails": "DEN -17.5",
+    "overUnder": 36.5
+  },
+  "coverage": {
+    "completedGames": 22,
+    "playerLines": 242,
+    "homeHistory": 11,
+    "awayHistory": 11,
+    "note": "Verified pregame nflverse weekly player stats. Week-level cutoff excludes the current game. Game-day actives, route participation, weather and sportsbook prices remain unverified."
+  },
+  "supplementalCoverage": {
+    "stats": "available",
+    "snaps": "available",
+    "injuries": "available",
+    "statsRows": 4005,
+    "snapsRows": 16709,
+    "injuryRows": 348,
+    "season": 2026,
+    "week": 13,
+    "attribution": "nflverse/nflverse-data (CC BY 4.0)",
+    "sourceWarnings": [],
+    "rosters": "available",
+    "schedules": "available",
+    "unavailableCount": 54,
+    "scoredGamesCount": 179
+  },
+  "unavailablePlayers": [
+    {
+      "id": "00-0033862",
+      "name": "Zane Gonzalez",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0034285",
+      "name": "Zach Sieler",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0034779",
+      "name": "Ronnie Harrison",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0035686",
+      "name": "Michael Deiter",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0036114",
+      "name": "A.J. Green",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0036158",
+      "name": "J.K. Dobbins",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0037078",
+      "name": "Cole Turner",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0037230",
+      "name": "Israel Antwine",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0037303",
+      "name": "Matt Henningsen",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0038106",
+      "name": "Eyioma Uwazurike",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0038128",
+      "name": "Malik Willis",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0038521",
+      "name": "Reese Taylor",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039003",
+      "name": "Drew Sanders",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039004",
+      "name": "Carter Warren",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039040",
+      "name": "De'Von Achane",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039262",
+      "name": "Gottlieb Ayedze",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039312",
+      "name": "Miles Battle",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039438",
+      "name": "Nick Gargiulo",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039481",
+      "name": "Storm Duck",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039548",
+      "name": "Ron Stone Jr.",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039565",
+      "name": "Levelle Bailey",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039568",
+      "name": "Frank Crum",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039809",
+      "name": "Jonah Elliss",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039880",
+      "name": "Malik Washington",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040054",
+      "name": "Seth Coleman-Lyles",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040153",
+      "name": "Sai'vion Jones",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040175",
+      "name": "Jordan Phillips",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040240",
+      "name": "Caleb Lohner",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040248",
+      "name": "Zeek Biggers",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040304",
+      "name": "Alex Huntley",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040400",
+      "name": "Donovan Edwards",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040403",
+      "name": "Fatorma Mulbah",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040442",
+      "name": "Marques Cox",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040454",
+      "name": "Kristian Williams",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040573",
+      "name": "Cam Riley",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040604",
+      "name": "Jahfari Harvey",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040730",
+      "name": "RJ Harvey",
+      "team": "DEN",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040808",
+      "name": "Jaheim Thomas",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041136",
+      "name": "Rene Konga",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041137",
+      "name": "Kevin Cline",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041158",
+      "name": "Donaven McCulley",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041160",
+      "name": "Louis Moore",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041161",
+      "name": "Le'Veon Moss",
+      "team": "MIA",
+      "status": "RET",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041165",
+      "name": "Coleman Bennett",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041207",
+      "name": "Ethan Conner",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041295",
+      "name": "Dasan McCullough",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041298",
+      "name": "Parker Robertson",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041301",
+      "name": "Taurean York",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041473",
+      "name": "Stephen Dix Jr",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041514",
+      "name": "Jai'Onte' McMillan",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041526",
+      "name": "Trey Moore",
+      "team": "MIA",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041566",
+      "name": "Jeremiah Franklin",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041589",
+      "name": "Ricardo Hallman",
+      "team": "DEN",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041596",
+      "name": "Cam Rice",
+      "team": "MIA",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    }
+  ],
+  "playerPicks": [
+    {
+      "id": "nflverse:00-0041523:receivingYards:25",
+      "athleteId": "nflverse:00-0041523",
+      "player": "Caleb Douglas",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 52.5,
+      "sampleGames": 6,
+      "historicalHits": 6,
+      "recentValues": [
+        49,
+        30,
+        71,
+        70,
+        43,
+        70
+      ],
+      "researchScore": 66,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 89.15,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 69.99732876626506,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 55.5; last three listed: 50.0.",
+        "Cleared 25 in 6/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 9.0 per game.",
+        "Recent snap share 81.7%; target share 25.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 9,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 25.934343434343432,
+        "snapShare": 81.66666666666667,
+        "status": "unverified",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0041496:rushingYards:25",
+      "athleteId": "nflverse:00-0041496",
+      "player": "Jonah Coleman",
+      "teamId": "7",
+      "position": "RB",
+      "market": "rushingYards",
+      "line": 25,
+      "label": "25+ rushing yards",
+      "projection": 60.2,
+      "sampleGames": 6,
+      "historicalHits": 6,
+      "recentValues": [
+        26,
+        111,
+        57,
+        41,
+        54,
+        39
+      ],
+      "researchScore": 64,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 83.81133333333335,
+        "matchup": 52.898812157516765,
+        "gameScript": 50,
+        "efficiency": 62.59656326035051,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 54.7; last three listed: 64.7.",
+        "Cleared 25 in 6/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: carries 18.7 per game.",
+        "Recent snap share 76%; target share 17.5%.",
+        "Opponent RB opportunity allowance / league baseline: 1.10x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 18.666666666666668,
+        "passingAttempts": 0,
+        "targetShare": 17.46323529411763,
+        "snapShare": 76,
+        "status": "unverified",
+        "defenseRatio": 1.0966270719172255
+      }
+    },
+    {
+      "id": "nflverse:00-0041523:receptions:2",
+      "athleteId": "nflverse:00-0041523",
+      "player": "Caleb Douglas",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 3,
+      "sampleGames": 6,
+      "historicalHits": 6,
+      "recentValues": [
+        3,
+        2,
+        3,
+        6,
+        4,
+        2
+      ],
+      "researchScore": 64,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 85.475,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 65.5691303103382,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 2.7.",
+        "Cleared 2 in 6/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 9.0 per game.",
+        "Recent snap share 81.7%; target share 25.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 9,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 25.934343434343432,
+        "snapShare": 81.66666666666667,
+        "status": "unverified",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0041496:receptions:2",
+      "athleteId": "nflverse:00-0041496",
+      "player": "Jonah Coleman",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 4.8,
+      "sampleGames": 6,
+      "historicalHits": 6,
+      "recentValues": [
+        8,
+        4,
+        4,
+        4,
+        2,
+        3
+      ],
+      "researchScore": 63,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 80.92244444444445,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 64.34752415750147,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 4.2; last three listed: 5.3.",
+        "Cleared 2 in 6/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 6.3 per game.",
+        "Recent snap share 76%; target share 17.5%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 18.666666666666668,
+        "passingAttempts": 0,
+        "targetShare": 17.46323529411763,
+        "snapShare": 76,
+        "status": "unverified",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0041523:receivingYards:50",
+      "athleteId": "nflverse:00-0041523",
+      "player": "Caleb Douglas",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 50,
+      "label": "50+ receiving yards",
+      "projection": 52.5,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        49,
+        30,
+        71,
+        70,
+        43,
+        70
+      ],
+      "researchScore": 63,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 80.91975,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 69.99732876626506,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 55.5; last three listed: 50.0.",
+        "Cleared 50 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 9.0 per game.",
+        "Recent snap share 81.7%; target share 25.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 9,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 25.934343434343432,
+        "snapShare": 81.66666666666667,
+        "status": "unverified",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0040198:rushingYards:25",
+      "athleteId": "nflverse:00-0040198",
+      "player": "Ollie Gordon II",
+      "teamId": "15",
+      "position": "RB",
+      "market": "rushingYards",
+      "line": 25,
+      "label": "25+ rushing yards",
+      "projection": 71.3,
+      "sampleGames": 6,
+      "historicalHits": 6,
+      "recentValues": [
+        65,
+        69,
+        76,
+        55,
+        69,
+        103
+      ],
+      "researchScore": 62,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 76.90833333333333,
+        "matchup": 50.70555801368231,
+        "gameScript": 50,
+        "efficiency": 72.84849429501551,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 72.8; last three listed: 70.0.",
+        "Cleared 25 in 6/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: carries 15.7 per game.",
+        "Recent snap share unknown; target share 14.1%.",
+        "Opponent RB opportunity allowance / league baseline: 1.02x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 15.666666666666666,
+        "passingAttempts": 0,
+        "targetShare": 14.071969696969697,
+        "snapShare": null,
+        "status": "unverified",
+        "defenseRatio": 1.023518600456077
+      }
+    },
+    {
+      "id": "nflverse:00-0041496:receptions:3",
+      "athleteId": "nflverse:00-0041496",
+      "player": "Jonah Coleman",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 4.8,
+      "sampleGames": 6,
+      "historicalHits": 5,
+      "recentValues": [
+        8,
+        4,
+        4,
+        4,
+        2,
+        3
+      ],
+      "researchScore": 62,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 78.50161111111112,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 64.34752415750147,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 4.2; last three listed: 5.3.",
+        "Cleared 3 in 5/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 6.3 per game.",
+        "Recent snap share 76%; target share 17.5%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 18.666666666666668,
+        "passingAttempts": 0,
+        "targetShare": 17.46323529411763,
+        "snapShare": 76,
+        "status": "unverified",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0041496:rushingYards:50",
+      "athleteId": "nflverse:00-0041496",
+      "player": "Jonah Coleman",
+      "teamId": "7",
+      "position": "RB",
+      "market": "rushingYards",
+      "line": 50,
+      "label": "50+ rushing yards",
+      "projection": 60.2,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        26,
+        111,
+        57,
+        41,
+        54,
+        39
+      ],
+      "researchScore": 62,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 77.19633333333334,
+        "matchup": 52.898812157516765,
+        "gameScript": 50,
+        "efficiency": 62.59656326035051,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 54.7; last three listed: 64.7.",
+        "Cleared 50 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: carries 18.7 per game.",
+        "Recent snap share 76%; target share 17.5%.",
+        "Opponent RB opportunity allowance / league baseline: 1.10x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 18.666666666666668,
+        "passingAttempts": 0,
+        "targetShare": 17.46323529411763,
+        "snapShare": 76,
+        "status": "unverified",
+        "defenseRatio": 1.0966270719172255
+      }
+    },
+    {
+      "id": "nflverse:00-0041523:receptions:3",
+      "athleteId": "nflverse:00-0041523",
+      "player": "Caleb Douglas",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 3,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        3,
+        2,
+        3,
+        6,
+        4,
+        2
+      ],
+      "researchScore": 62,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 80.4,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 65.5691303103382,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 2.7.",
+        "Cleared 3 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 9.0 per game.",
+        "Recent snap share 81.7%; target share 25.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 9,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 25.934343434343432,
+        "snapShare": 81.66666666666667,
+        "status": "unverified",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0040198:rushingYards:50",
+      "athleteId": "nflverse:00-0040198",
+      "player": "Ollie Gordon II",
+      "teamId": "15",
+      "position": "RB",
+      "market": "rushingYards",
+      "line": 50,
+      "label": "50+ rushing yards",
+      "projection": 71.3,
+      "sampleGames": 6,
+      "historicalHits": 6,
+      "recentValues": [
+        65,
+        69,
+        76,
+        55,
+        69,
+        103
+      ],
+      "researchScore": 60,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 72.62608333333333,
+        "matchup": 50.70555801368231,
+        "gameScript": 50,
+        "efficiency": 72.84849429501551,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 72.8; last three listed: 70.0.",
+        "Cleared 50 in 6/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: carries 15.7 per game.",
+        "Recent snap share unknown; target share 14.1%.",
+        "Opponent RB opportunity allowance / league baseline: 1.02x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 15.666666666666666,
+        "passingAttempts": 0,
+        "targetShare": 14.071969696969697,
+        "snapShare": null,
+        "status": "unverified",
+        "defenseRatio": 1.023518600456077
+      }
+    },
+    {
+      "id": "nflverse:00-0037252:receptions:2",
+      "athleteId": "nflverse:00-0037252",
+      "player": "Greg Dulcich",
+      "teamId": "15",
+      "position": "TE",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 5,
+      "recentValues": [
+        7,
+        2,
+        0,
+        2,
+        4,
+        5
+      ],
+      "researchScore": 60,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 74.30705555555556,
+        "matchup": 54.93649859847043,
+        "gameScript": 50,
+        "efficiency": 56.005208898596344,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 3.0.",
+        "Cleared 2 in 5/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.7 per game.",
+        "Recent snap share 63%; target share 15.8%.",
+        "Opponent TE opportunity allowance / league baseline: 1.16x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.666666666666667,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 15.820707070707066,
+        "snapShare": 63,
+        "status": "unverified",
+        "defenseRatio": 1.1645499532823476
+      }
+    },
+    {
+      "id": "nflverse:00-0041496:receptions:4",
+      "athleteId": "nflverse:00-0041496",
+      "player": "Jonah Coleman",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 4.8,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        8,
+        4,
+        4,
+        4,
+        2,
+        3
+      ],
+      "researchScore": 60,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 74.29431944444445,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 64.34752415750147,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 4.2; last three listed: 5.3.",
+        "Cleared 4 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 6.3 per game.",
+        "Recent snap share 76%; target share 17.5%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 18.666666666666668,
+        "passingAttempts": 0,
+        "targetShare": 17.46323529411763,
+        "snapShare": 76,
+        "status": "unverified",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0041496:receivingYards:25",
+      "athleteId": "nflverse:00-0041496",
+      "player": "Jonah Coleman",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 31.8,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        46,
+        18,
+        31,
+        63,
+        15,
+        19
+      ],
+      "researchScore": 60,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 75.03544444444445,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 60.992651503300095,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 32.0; last three listed: 31.7.",
+        "Cleared 25 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 6.3 per game.",
+        "Recent snap share 76%; target share 17.5%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 18.666666666666668,
+        "passingAttempts": 0,
+        "targetShare": 17.46323529411763,
+        "snapShare": 76,
+        "status": "unverified",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0040198:receptions:2",
+      "athleteId": "nflverse:00-0040198",
+      "player": "Ollie Gordon II",
+      "teamId": "15",
+      "position": "RB",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 3.5,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        7,
+        2,
+        4,
+        1,
+        0,
+        1
+      ],
+      "researchScore": 59,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 72.28541666666666,
+        "matchup": 54.55723737877277,
+        "gameScript": 50,
+        "efficiency": 46.91929061623174,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.5; last three listed: 4.3.",
+        "Cleared 2 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share unknown; target share 14.1%.",
+        "Opponent RB opportunity allowance / league baseline: 1.15x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 15.666666666666666,
+        "passingAttempts": 0,
+        "targetShare": 14.071969696969697,
+        "snapShare": null,
+        "status": "unverified",
+        "defenseRatio": 1.151907912625759
+      }
+    },
+    {
+      "id": "nflverse:00-0039732:passingYards:150",
+      "athleteId": "nflverse:00-0039732",
+      "player": "Bo Nix",
+      "teamId": "7",
+      "position": "QB",
+      "market": "passingYards",
+      "line": 150,
+      "label": "150+ passing yards",
+      "projection": 204.3,
+      "sampleGames": 6,
+      "historicalHits": 5,
+      "recentValues": [
+        169,
+        225,
+        237,
+        222,
+        222,
+        107
+      ],
+      "researchScore": 59,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 72.4639393939394,
+        "matchup": 45.805864651130236,
+        "gameScript": 50,
+        "efficiency": 71.88490391042076,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 197.0; last three listed: 210.3.",
+        "Cleared 150 in 5/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: attempts 37.3 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 0.86x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 4,
+        "passingAttempts": 37.333333333333336,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "unverified",
+        "defenseRatio": 0.8601954883710079
+      }
+    },
+    {
+      "id": "nflverse:00-0036613:receivingYards:25",
+      "athleteId": "nflverse:00-0036613",
+      "player": "Jaylen Waddle",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 43.5,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        53,
+        61,
+        22,
+        39,
+        48,
+        24
+      ],
+      "researchScore": 58,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 71.80716666666666,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 67.74393886937806,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 41.2; last three listed: 45.3.",
+        "Cleared 25 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 46%; target share 13.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 13.897058823529415,
+        "snapShare": 46,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0040134:receivingYards:25",
+      "athleteId": "nflverse:00-0040134",
+      "player": "Pat Bryant",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 40.4,
+      "sampleGames": 6,
+      "historicalHits": 5,
+      "recentValues": [
+        42,
+        32,
+        56,
+        47,
+        44,
+        0
+      ],
+      "researchScore": 58,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 73.11461111111112,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 62.962779380797265,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 36.8; last three listed: 43.3.",
+        "Cleared 25 in 5/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.3 per game.",
+        "Recent snap share 60.7%; target share 14.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 60.666666666666664,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0039732:passingYards:200",
+      "athleteId": "nflverse:00-0039732",
+      "player": "Bo Nix",
+      "teamId": "7",
+      "position": "QB",
+      "market": "passingYards",
+      "line": 200,
+      "label": "200+ passing yards",
+      "projection": 204.3,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        169,
+        225,
+        237,
+        222,
+        222,
+        107
+      ],
+      "researchScore": 58,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 68.88810606060606,
+        "matchup": 45.805864651130236,
+        "gameScript": 50,
+        "efficiency": 71.88490391042076,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 197.0; last three listed: 210.3.",
+        "Cleared 200 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: attempts 37.3 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 0.86x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 4,
+        "passingAttempts": 37.333333333333336,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "unverified",
+        "defenseRatio": 0.8601954883710079
+      }
+    },
+    {
+      "id": "nflverse:00-0037252:receivingYards:25",
+      "athleteId": "nflverse:00-0037252",
+      "player": "Greg Dulcich",
+      "teamId": "15",
+      "position": "TE",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 26.2,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        48,
+        12,
+        0,
+        14,
+        43,
+        86
+      ],
+      "researchScore": 58,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 68.78405555555557,
+        "matchup": 54.93649859847043,
+        "gameScript": 50,
+        "efficiency": 50.07490524532797,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 33.8; last three listed: 20.0.",
+        "Cleared 25 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.7 per game.",
+        "Recent snap share 63%; target share 15.8%.",
+        "Opponent TE opportunity allowance / league baseline: 1.16x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.666666666666667,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 15.820707070707066,
+        "snapShare": 63,
+        "status": "unverified",
+        "defenseRatio": 1.1645499532823476
+      }
+    },
+    {
+      "id": "nflverse:00-0037252:receptions:3",
+      "athleteId": "nflverse:00-0037252",
+      "player": "Greg Dulcich",
+      "teamId": "15",
+      "position": "TE",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        7,
+        2,
+        0,
+        2,
+        4,
+        5
+      ],
+      "researchScore": 58,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 68.79455555555556,
+        "matchup": 54.93649859847043,
+        "gameScript": 50,
+        "efficiency": 56.005208898596344,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 3.0.",
+        "Cleared 3 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.7 per game.",
+        "Recent snap share 63%; target share 15.8%.",
+        "Opponent TE opportunity allowance / league baseline: 1.16x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.666666666666667,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 15.820707070707066,
+        "snapShare": 63,
+        "status": "unverified",
+        "defenseRatio": 1.1645499532823476
+      }
+    },
+    {
+      "id": "nflverse:00-0037252:receptions:4",
+      "athleteId": "nflverse:00-0037252",
+      "player": "Greg Dulcich",
+      "teamId": "15",
+      "position": "TE",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        7,
+        2,
+        0,
+        2,
+        4,
+        5
+      ],
+      "researchScore": 58,
+      "grade": "RESEARCH",
+      "decisionReasons": [
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 68.26955555555557,
+        "matchup": 54.93649859847043,
+        "gameScript": 50,
+        "efficiency": 56.005208898596344,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 3.0.",
+        "Cleared 4 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.7 per game.",
+        "Recent snap share 63%; target share 15.8%.",
+        "Opponent TE opportunity allowance / league baseline: 1.16x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.666666666666667,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 15.820707070707066,
+        "snapShare": 63,
+        "status": "unverified",
+        "defenseRatio": 1.1645499532823476
+      }
+    },
+    {
+      "id": "nflverse:00-0036613:receptions:2",
+      "athleteId": "nflverse:00-0036613",
+      "player": "Jaylen Waddle",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 5,
+      "recentValues": [
+        5,
+        3,
+        1,
+        3,
+        4,
+        4
+      ],
+      "researchScore": 57,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 70.09216666666667,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 66.9041991462912,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 3.0.",
+        "Cleared 2 in 5/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 46%; target share 13.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 13.897058823529415,
+        "snapShare": 46,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0040134:receptions:2",
+      "athleteId": "nflverse:00-0040134",
+      "player": "Pat Bryant",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 5,
+      "recentValues": [
+        4,
+        3,
+        4,
+        3,
+        2,
+        0
+      ],
+      "researchScore": 57,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 73.03061111111111,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 61.961412887922734,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.7; last three listed: 3.7.",
+        "Cleared 2 in 5/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.3 per game.",
+        "Recent snap share 60.7%; target share 14.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 60.666666666666664,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0034348:receptions:2",
+      "athleteId": "nflverse:00-0034348",
+      "player": "Courtland Sutton",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 2.2,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        1,
+        0,
+        5,
+        4,
+        3,
+        2
+      ],
+      "researchScore": 57,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 73.19769444444444,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 56.09044821276094,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.5; last three listed: 2.0.",
+        "Cleared 2 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 6.3 per game.",
+        "Recent snap share 74%; target share 17.6%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 17.573529411764703,
+        "snapShare": 74,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0033881:receptions:2",
+      "athleteId": "nflverse:00-0033881",
+      "player": "Evan Engram",
+      "teamId": "7",
+      "position": "TE",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        0,
+        6,
+        4,
+        0,
+        1,
+        2
+      ],
+      "researchScore": 56,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 68.61041666666667,
+        "matchup": 48.98986053915631,
+        "gameScript": 50,
+        "efficiency": 44.58822112855333,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.2; last three listed: 3.3.",
+        "Cleared 2 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 50%; target share 14.9%.",
+        "Opponent TE opportunity allowance / league baseline: 0.97x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 50,
+        "status": "unverified",
+        "defenseRatio": 0.9663286846385437
+      }
+    },
+    {
+      "id": "nflverse:00-0039732:passingTds:1",
+      "athleteId": "nflverse:00-0039732",
+      "player": "Bo Nix",
+      "teamId": "7",
+      "position": "QB",
+      "market": "passingTds",
+      "line": 1,
+      "label": "1+ passing TDs",
+      "projection": 1,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "researchScore": 56,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 68.66060606060606,
+        "matchup": 45.805864651130236,
+        "gameScript": 50,
+        "efficiency": 51.42261966752959,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 1.0; last three listed: 1.0.",
+        "Cleared 1 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: attempts 37.3 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 0.86x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 4,
+        "passingAttempts": 37.333333333333336,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "unverified",
+        "defenseRatio": 0.8601954883710079
+      }
+    },
+    {
+      "id": "nflverse:00-0034348:receptions:3",
+      "athleteId": "nflverse:00-0034348",
+      "player": "Courtland Sutton",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 2.2,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        1,
+        0,
+        5,
+        4,
+        3,
+        2
+      ],
+      "researchScore": 56,
+      "grade": "RESEARCH",
+      "decisionReasons": [
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 72.01644444444445,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 56.09044821276094,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.5; last three listed: 2.0.",
+        "Cleared 3 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 6.3 per game.",
+        "Recent snap share 74%; target share 17.6%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 17.573529411764703,
+        "snapShare": 74,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0034348:receivingYards:25",
+      "athleteId": "nflverse:00-0034348",
+      "player": "Courtland Sutton",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 21.4,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        4,
+        0,
+        45,
+        53,
+        45,
+        19
+      ],
+      "researchScore": 56,
+      "grade": "RESEARCH",
+      "decisionReasons": [
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 72.01644444444445,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 53.44712519517634,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 27.7; last three listed: 16.3.",
+        "Cleared 25 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 6.3 per game.",
+        "Recent snap share 74%; target share 17.6%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 17.573529411764703,
+        "snapShare": 74,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0036613:receptions:3",
+      "athleteId": "nflverse:00-0036613",
+      "player": "Jaylen Waddle",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 5,
+      "recentValues": [
+        5,
+        3,
+        1,
+        3,
+        4,
+        4
+      ],
+      "researchScore": 55,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 64.57966666666667,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 66.9041991462912,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 3.0.",
+        "Cleared 3 in 5/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 46%; target share 13.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 13.897058823529415,
+        "snapShare": 46,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0040134:receptions:3",
+      "athleteId": "nflverse:00-0040134",
+      "player": "Pat Bryant",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        4,
+        3,
+        4,
+        3,
+        2,
+        0
+      ],
+      "researchScore": 55,
+      "grade": "RESEARCH",
+      "decisionReasons": [],
+      "factors": {
+        "usage": 67.40144444444445,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 61.961412887922734,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.7; last three listed: 3.7.",
+        "Cleared 3 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.3 per game.",
+        "Recent snap share 60.7%; target share 14.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 60.666666666666664,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0036613:receptions:4",
+      "athleteId": "nflverse:00-0036613",
+      "player": "Jaylen Waddle",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        5,
+        3,
+        1,
+        3,
+        4,
+        4
+      ],
+      "researchScore": 55,
+      "grade": "RESEARCH",
+      "decisionReasons": [
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 64.05466666666666,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 66.9041991462912,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 3.0.",
+        "Cleared 4 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 46%; target share 13.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 13.897058823529415,
+        "snapShare": 46,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0041523:receptions:4",
+      "athleteId": "nflverse:00-0041523",
+      "player": "Caleb Douglas",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 3,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        3,
+        2,
+        3,
+        6,
+        4,
+        2
+      ],
+      "researchScore": 62,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 80.4,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 65.5691303103382,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.3; last three listed: 2.7.",
+        "Cleared 4 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 9.0 per game.",
+        "Recent snap share 81.7%; target share 25.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 9,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 25.934343434343432,
+        "snapShare": 81.66666666666667,
+        "status": "unverified",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0041496:rushingYards:75",
+      "athleteId": "nflverse:00-0041496",
+      "player": "Jonah Coleman",
+      "teamId": "7",
+      "position": "RB",
+      "market": "rushingYards",
+      "line": 75,
+      "label": "75+ rushing yards",
+      "projection": 60.2,
+      "sampleGames": 6,
+      "historicalHits": 1,
+      "recentValues": [
+        26,
+        111,
+        57,
+        41,
+        54,
+        39
+      ],
+      "researchScore": 61,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 75.06133333333335,
+        "matchup": 52.898812157516765,
+        "gameScript": 50,
+        "efficiency": 62.59656326035051,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 54.7; last three listed: 64.7.",
+        "Cleared 75 in 1/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: carries 18.7 per game.",
+        "Recent snap share 76%; target share 17.5%.",
+        "Opponent RB opportunity allowance / league baseline: 1.10x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 18.666666666666668,
+        "passingAttempts": 0,
+        "targetShare": 17.46323529411763,
+        "snapShare": 76,
+        "status": "unverified",
+        "defenseRatio": 1.0966270719172255
+      }
+    },
+    {
+      "id": "nflverse:00-0040198:rushingYards:75",
+      "athleteId": "nflverse:00-0040198",
+      "player": "Ollie Gordon II",
+      "teamId": "15",
+      "position": "RB",
+      "market": "rushingYards",
+      "line": 75,
+      "label": "75+ rushing yards",
+      "projection": 71.3,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        65,
+        69,
+        76,
+        55,
+        69,
+        103
+      ],
+      "researchScore": 59,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line."
+      ],
+      "factors": {
+        "usage": 68.15833333333333,
+        "matchup": 50.70555801368231,
+        "gameScript": 50,
+        "efficiency": 72.84849429501551,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 72.8; last three listed: 70.0.",
+        "Cleared 75 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: carries 15.7 per game.",
+        "Recent snap share unknown; target share 14.1%.",
+        "Opponent RB opportunity allowance / league baseline: 1.02x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 15.666666666666666,
+        "passingAttempts": 0,
+        "targetShare": 14.071969696969697,
+        "snapShare": null,
+        "status": "unverified",
+        "defenseRatio": 1.023518600456077
+      }
+    },
+    {
+      "id": "nflverse:00-0041496:receivingYards:50",
+      "athleteId": "nflverse:00-0041496",
+      "player": "Jonah Coleman",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receivingYards",
+      "line": 50,
+      "label": "50+ receiving yards",
+      "projection": 31.8,
+      "sampleGames": 6,
+      "historicalHits": 1,
+      "recentValues": [
+        46,
+        18,
+        31,
+        63,
+        15,
+        19
+      ],
+      "researchScore": 59,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 72.17244444444445,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 60.992651503300095,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 32.0; last three listed: 31.7.",
+        "Cleared 50 in 1/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 6.3 per game.",
+        "Recent snap share 76%; target share 17.5%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 6.333333333333333,
+        "carries": 18.666666666666668,
+        "passingAttempts": 0,
+        "targetShare": 17.46323529411763,
+        "snapShare": 76,
+        "status": "unverified",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0040198:receptions:3",
+      "athleteId": "nflverse:00-0040198",
+      "player": "Ollie Gordon II",
+      "teamId": "15",
+      "position": "RB",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 3.5,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        7,
+        2,
+        4,
+        1,
+        0,
+        1
+      ],
+      "researchScore": 56,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line."
+      ],
+      "factors": {
+        "usage": 66.14583333333334,
+        "matchup": 54.55723737877277,
+        "gameScript": 50,
+        "efficiency": 46.91929061623174,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.5; last three listed: 4.3.",
+        "Cleared 3 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share unknown; target share 14.1%.",
+        "Opponent RB opportunity allowance / league baseline: 1.15x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 15.666666666666666,
+        "passingAttempts": 0,
+        "targetShare": 14.071969696969697,
+        "snapShare": null,
+        "status": "unverified",
+        "defenseRatio": 1.151907912625759
+      }
+    },
+    {
+      "id": "nflverse:00-0040198:receptions:4",
+      "athleteId": "nflverse:00-0040198",
+      "player": "Ollie Gordon II",
+      "teamId": "15",
+      "position": "RB",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 3.5,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        7,
+        2,
+        4,
+        1,
+        0,
+        1
+      ],
+      "researchScore": 56,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 64.36666666666667,
+        "matchup": 54.55723737877277,
+        "gameScript": 50,
+        "efficiency": 46.91929061623174,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.5; last three listed: 4.3.",
+        "Cleared 4 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share unknown; target share 14.1%.",
+        "Opponent RB opportunity allowance / league baseline: 1.15x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 15.666666666666666,
+        "passingAttempts": 0,
+        "targetShare": 14.071969696969697,
+        "snapShare": null,
+        "status": "unverified",
+        "defenseRatio": 1.151907912625759
+      }
+    },
+    {
+      "id": "nflverse:00-0039732:passingTds:2",
+      "athleteId": "nflverse:00-0039732",
+      "player": "Bo Nix",
+      "teamId": "7",
+      "position": "QB",
+      "market": "passingTds",
+      "line": 2,
+      "label": "2+ passing TDs",
+      "projection": 1,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        0
+      ],
+      "researchScore": 56,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 68.66060606060606,
+        "matchup": 45.805864651130236,
+        "gameScript": 50,
+        "efficiency": 51.42261966752959,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 1.0; last three listed: 1.0.",
+        "Cleared 2 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: attempts 37.3 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 0.86x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 4,
+        "passingAttempts": 37.333333333333336,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "unverified",
+        "defenseRatio": 0.8601954883710079
+      }
+    },
+    {
+      "id": "nflverse:00-0036613:receivingYards:50",
+      "athleteId": "nflverse:00-0036613",
+      "player": "Jaylen Waddle",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 50,
+      "label": "50+ receiving yards",
+      "projection": 43.5,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        53,
+        61,
+        22,
+        39,
+        48,
+        24
+      ],
+      "researchScore": 55,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 64.05466666666666,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 67.74393886937806,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 41.2; last three listed: 45.3.",
+        "Cleared 50 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 46%; target share 13.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 13.897058823529415,
+        "snapShare": 46,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0040134:receptions:4",
+      "athleteId": "nflverse:00-0040134",
+      "player": "Pat Bryant",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 3.2,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        4,
+        3,
+        4,
+        3,
+        2,
+        0
+      ],
+      "researchScore": 55,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 66.64311111111112,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 61.961412887922734,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.7; last three listed: 3.7.",
+        "Cleared 4 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.3 per game.",
+        "Recent snap share 60.7%; target share 14.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 60.666666666666664,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0040134:receivingYards:50",
+      "athleteId": "nflverse:00-0040134",
+      "player": "Pat Bryant",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 50,
+      "label": "50+ receiving yards",
+      "projection": 40.4,
+      "sampleGames": 6,
+      "historicalHits": 1,
+      "recentValues": [
+        42,
+        32,
+        56,
+        47,
+        44,
+        0
+      ],
+      "researchScore": 55,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 66.64311111111112,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 62.962779380797265,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 36.8; last three listed: 43.3.",
+        "Cleared 50 in 1/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.3 per game.",
+        "Recent snap share 60.7%; target share 14.9%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5.333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 60.666666666666664,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0040198:receivingYards:25",
+      "athleteId": "nflverse:00-0040198",
+      "player": "Ollie Gordon II",
+      "teamId": "15",
+      "position": "RB",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 22.6,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        48,
+        -2,
+        39,
+        9,
+        0,
+        0
+      ],
+      "researchScore": 55,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 64.36666666666667,
+        "matchup": 54.55723737877277,
+        "gameScript": 50,
+        "efficiency": 34.97297225326944,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 15.7; last three listed: 28.3.",
+        "Cleared 25 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share unknown; target share 14.1%.",
+        "Opponent RB opportunity allowance / league baseline: 1.15x (11 opponent games).",
+        "Week-specific injury report: not designated; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 15.666666666666666,
+        "passingAttempts": 0,
+        "targetShare": 14.071969696969697,
+        "snapShare": null,
+        "status": "unverified",
+        "defenseRatio": 1.151907912625759
+      }
+    },
+    {
+      "id": "nflverse:00-0033881:receivingYards:25",
+      "athleteId": "nflverse:00-0033881",
+      "player": "Evan Engram",
+      "teamId": "7",
+      "position": "TE",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 28.8,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        0,
+        74,
+        33,
+        0,
+        2,
+        13
+      ],
+      "researchScore": 54,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line."
+      ],
+      "factors": {
+        "usage": 65.94866666666667,
+        "matchup": 48.98986053915631,
+        "gameScript": 50,
+        "efficiency": 34.14859305965596,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 20.3; last three listed: 35.7.",
+        "Cleared 25 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 50%; target share 14.9%.",
+        "Opponent TE opportunity allowance / league baseline: 0.97x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 50,
+        "status": "unverified",
+        "defenseRatio": 0.9663286846385437
+      }
+    },
+    {
+      "id": "nflverse:00-0033881:receptions:4",
+      "athleteId": "nflverse:00-0033881",
+      "player": "Evan Engram",
+      "teamId": "7",
+      "position": "TE",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        0,
+        6,
+        4,
+        0,
+        1,
+        2
+      ],
+      "researchScore": 54,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 64.36666666666667,
+        "matchup": 48.98986053915631,
+        "gameScript": 50,
+        "efficiency": 44.58822112855333,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.2; last three listed: 3.3.",
+        "Cleared 4 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 50%; target share 14.9%.",
+        "Opponent TE opportunity allowance / league baseline: 0.97x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 50,
+        "status": "unverified",
+        "defenseRatio": 0.9663286846385437
+      }
+    },
+    {
+      "id": "nflverse:00-0033881:receptions:3",
+      "athleteId": "nflverse:00-0033881",
+      "player": "Evan Engram",
+      "teamId": "7",
+      "position": "TE",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        0,
+        6,
+        4,
+        0,
+        1,
+        2
+      ],
+      "researchScore": 54,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 64.36666666666667,
+        "matchup": 48.98986053915631,
+        "gameScript": 50,
+        "efficiency": 44.58822112855333,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 2.2; last three listed: 3.3.",
+        "Cleared 3 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 5.0 per game.",
+        "Recent snap share 50%; target share 14.9%.",
+        "Opponent TE opportunity allowance / league baseline: 0.97x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 5,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 14.901960784313731,
+        "snapShare": 50,
+        "status": "unverified",
+        "defenseRatio": 0.9663286846385437
+      }
+    },
+    {
+      "id": "nflverse:00-0041525:receptions:2",
+      "athleteId": "nflverse:00-0041525",
+      "player": "Chris Bell",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 1.6,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        3,
+        1,
+        0,
+        4,
+        3,
+        0
+      ],
+      "researchScore": 53,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Research score below the 55/100 minimum.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 58.36644444444445,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 49.98278730709262,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 1.8; last three listed: 1.3.",
+        "Cleared 2 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 3.3 per game.",
+        "Recent snap share 65.7%; target share 9.8%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 3.3333333333333335,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 9.794372294372288,
+        "snapShare": 65.66666666666667,
+        "status": "unverified",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0039880:receptions:2",
+      "athleteId": "nflverse:00-0039880",
+      "player": "Malik Washington",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 6,
+      "recentValues": [
+        2,
+        3,
+        3,
+        2,
+        5,
+        3
+      ],
+      "researchScore": 52,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Research score below the 55/100 minimum."
+      ],
+      "factors": {
+        "usage": 63.682388888888894,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 68.33333333333333,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.0; last three listed: 2.7.",
+        "Cleared 2 in 6/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 3.7 per game.",
+        "Recent snap share 60.3%; target share 10.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 3.6666666666666665,
+        "carries": 0.6666666666666666,
+        "passingAttempts": 0.3333333333333333,
+        "targetShare": 10.852272727272732,
+        "snapShare": 60.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0038128:passingYards:150",
+      "athleteId": "nflverse:00-0038128",
+      "player": "Malik Willis",
+      "teamId": "15",
+      "position": "QB",
+      "market": "passingYards",
+      "line": 150,
+      "label": "150+ passing yards",
+      "projection": 173.7,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        128,
+        211,
+        208,
+        137,
+        85,
+        210
+      ],
+      "researchScore": 52,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Research score below the 55/100 minimum."
+      ],
+      "factors": {
+        "usage": 63.6232196969697,
+        "matchup": 53.071593533487295,
+        "gameScript": 50,
+        "efficiency": 69.44673960013819,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 163.2; last three listed: 182.3.",
+        "Cleared 150 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: attempts 26.0 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 1.10x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 3.6666666666666665,
+        "passingAttempts": 26,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "RES",
+        "defenseRatio": 1.1023864511162431
+      }
+    },
+    {
+      "id": "nflverse:00-0038128:passingYards:200",
+      "athleteId": "nflverse:00-0038128",
+      "player": "Malik Willis",
+      "teamId": "15",
+      "position": "QB",
+      "market": "passingYards",
+      "line": 200,
+      "label": "200+ passing yards",
+      "projection": 173.7,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        128,
+        211,
+        208,
+        137,
+        85,
+        210
+      ],
+      "researchScore": 52,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Research score below the 55/100 minimum.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 61.96363636363637,
+        "matchup": 53.071593533487295,
+        "gameScript": 50,
+        "efficiency": 69.44673960013819,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 163.2; last three listed: 182.3.",
+        "Cleared 200 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: attempts 26.0 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 1.10x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 3.6666666666666665,
+        "passingAttempts": 26,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "RES",
+        "defenseRatio": 1.1023864511162431
+      }
+    },
+    {
+      "id": "nflverse:00-0039880:receivingYards:25",
+      "athleteId": "nflverse:00-0039880",
+      "player": "Malik Washington",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 30.6,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        13,
+        30,
+        50,
+        21,
+        40,
+        27
+      ],
+      "researchScore": 51,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Research score below the 55/100 minimum."
+      ],
+      "factors": {
+        "usage": 61.75738888888889,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 65.95834316271552,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 30.2; last three listed: 31.0.",
+        "Cleared 25 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 3.7 per game.",
+        "Recent snap share 60.3%; target share 10.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 3.6666666666666665,
+        "carries": 0.6666666666666666,
+        "passingAttempts": 0.3333333333333333,
+        "targetShare": 10.852272727272732,
+        "snapShare": 60.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0036422:receptions:2",
+      "athleteId": "nflverse:00-0036422",
+      "player": "Adam Trautman",
+      "teamId": "7",
+      "position": "TE",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 1.4,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        2,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "researchScore": 51,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Not enough recent opportunity.",
+        "Research score below the 55/100 minimum.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 51.834666666666664,
+        "matchup": 48.98986053915631,
+        "gameScript": 50,
+        "efficiency": 53.07417596432748,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 1.2; last three listed: 1.7.",
+        "Cleared 2 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 2.0 per game.",
+        "Recent snap share 56%; target share 5.6%.",
+        "Opponent TE opportunity allowance / league baseline: 0.97x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 2,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 5.649509803921571,
+        "snapShare": 56,
+        "status": "unverified",
+        "defenseRatio": 0.9663286846385437
+      }
+    },
+    {
+      "id": "nflverse:00-0041436:receptions:2",
+      "athleteId": "nflverse:00-0041436",
+      "player": "DJ Herman",
+      "teamId": "15",
+      "position": "RB",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 1.2,
+      "sampleGames": 5,
+      "historicalHits": 1,
+      "recentValues": [
+        2,
+        1,
+        1,
+        0,
+        1
+      ],
+      "researchScore": 51,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Not enough recent opportunity.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 46.233777777777775,
+        "matchup": 54.55723737877277,
+        "gameScript": 50,
+        "efficiency": 57.864056378821346,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 5 earlier games.",
+        "Last 5 listed averages: 1.0; last three listed: 1.3.",
+        "Cleared 2 in 1/5 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 1.3 per game.",
+        "Recent snap share 43.7%; target share 3.7%.",
+        "Opponent RB opportunity allowance / league baseline: 1.15x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 5,
+        "targets": 1.3333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 3.718434343434344,
+        "snapShare": 43.666666666666664,
+        "status": "unverified",
+        "defenseRatio": 1.151907912625759
+      }
+    },
+    {
+      "id": "nflverse:00-0038128:passingTds:1",
+      "athleteId": "nflverse:00-0038128",
+      "player": "Malik Willis",
+      "teamId": "15",
+      "position": "QB",
+      "market": "passingTds",
+      "line": 1,
+      "label": "1+ passing TDs",
+      "projection": 1.1,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "researchScore": 50,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Research score below the 55/100 minimum."
+      ],
+      "factors": {
+        "usage": 63.10113636363637,
+        "matchup": 53.071593533487295,
+        "gameScript": 50,
+        "efficiency": 42.30384635005847,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 0.8; last three listed: 1.3.",
+        "Cleared 1 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: attempts 26.0 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 1.10x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 3.6666666666666665,
+        "passingAttempts": 26,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "RES",
+        "defenseRatio": 1.1023864511162431
+      }
+    },
+    {
+      "id": "nflverse:00-0039880:receptions:3",
+      "athleteId": "nflverse:00-0039880",
+      "player": "Malik Washington",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        2,
+        3,
+        3,
+        2,
+        5,
+        3
+      ],
+      "researchScore": 50,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Research score below the 55/100 minimum.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 59.39488888888889,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 68.33333333333333,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.0; last three listed: 2.7.",
+        "Cleared 3 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 3.7 per game.",
+        "Recent snap share 60.3%; target share 10.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 3.6666666666666665,
+        "carries": 0.6666666666666666,
+        "passingAttempts": 0.3333333333333333,
+        "targetShare": 10.852272727272732,
+        "snapShare": 60.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0039880:receivingYards:50",
+      "athleteId": "nflverse:00-0039880",
+      "player": "Malik Washington",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 50,
+      "label": "50+ receiving yards",
+      "projection": 30.6,
+      "sampleGames": 6,
+      "historicalHits": 1,
+      "recentValues": [
+        13,
+        30,
+        50,
+        21,
+        40,
+        27
+      ],
+      "researchScore": 50,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 59.39488888888889,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 65.95834316271552,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 30.2; last three listed: 31.0.",
+        "Cleared 50 in 1/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 3.7 per game.",
+        "Recent snap share 60.3%; target share 10.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 3.6666666666666665,
+        "carries": 0.6666666666666666,
+        "passingAttempts": 0.3333333333333333,
+        "targetShare": 10.852272727272732,
+        "snapShare": 60.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0039880:receptions:4",
+      "athleteId": "nflverse:00-0039880",
+      "player": "Malik Washington",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 1,
+      "recentValues": [
+        2,
+        3,
+        3,
+        2,
+        5,
+        3
+      ],
+      "researchScore": 50,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 59.39488888888889,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 68.33333333333333,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 3.0; last three listed: 2.7.",
+        "Cleared 4 in 1/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 3.7 per game.",
+        "Recent snap share 60.3%; target share 10.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 3.6666666666666665,
+        "carries": 0.6666666666666666,
+        "passingAttempts": 0.3333333333333333,
+        "targetShare": 10.852272727272732,
+        "snapShare": 60.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0038128:passingTds:2",
+      "athleteId": "nflverse:00-0038128",
+      "player": "Malik Willis",
+      "teamId": "15",
+      "position": "QB",
+      "market": "passingTds",
+      "line": 2,
+      "label": "2+ passing TDs",
+      "projection": 1.1,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        0,
+        2,
+        2,
+        1,
+        0,
+        0
+      ],
+      "researchScore": 49,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 61.96363636363637,
+        "matchup": 53.071593533487295,
+        "gameScript": 50,
+        "efficiency": 42.30384635005847,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 0.8; last three listed: 1.3.",
+        "Cleared 2 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: attempts 26.0 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 1.10x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 3.6666666666666665,
+        "passingAttempts": 26,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "RES",
+        "defenseRatio": 1.1023864511162431
+      }
+    },
+    {
+      "id": "nflverse:00-0040730:receptions:2",
+      "athleteId": "nflverse:00-0040730",
+      "player": "RJ Harvey",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 5,
+      "recentValues": [
+        2,
+        3,
+        0,
+        10,
+        6,
+        4
+      ],
+      "researchScore": 48,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Not enough recent opportunity.",
+        "Not enough offensive snaps.",
+        "Research score below the 55/100 minimum."
+      ],
+      "factors": {
+        "usage": 55.74536111111111,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 53.25303755564008,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 4.2; last three listed: 1.7.",
+        "Cleared 2 in 5/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 2.3 per game.",
+        "Recent snap share 34.3%; target share 9.7%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "Week-specific injury report: Questionable; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Observed offensive snap participation is low.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 2.3333333333333335,
+        "carries": 4,
+        "passingAttempts": 0,
+        "targetShare": 9.73737373737375,
+        "snapShare": 34.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0040730:receivingYards:25",
+      "athleteId": "nflverse:00-0040730",
+      "player": "RJ Harvey",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 31.9,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        54,
+        31,
+        0,
+        68,
+        41,
+        23
+      ],
+      "researchScore": 48,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Not enough recent opportunity.",
+        "Not enough offensive snaps.",
+        "Research score below the 55/100 minimum."
+      ],
+      "factors": {
+        "usage": 54.469611111111114,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 58.861120246028605,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 36.2; last three listed: 28.3.",
+        "Cleared 25 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 2.3 per game.",
+        "Recent snap share 34.3%; target share 9.7%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "Week-specific injury report: Questionable; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Observed offensive snap participation is low.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 2.3333333333333335,
+        "carries": 4,
+        "passingAttempts": 0,
+        "targetShare": 9.73737373737375,
+        "snapShare": 34.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0038128:rushingYards:25",
+      "athleteId": "nflverse:00-0038128",
+      "player": "Malik Willis",
+      "teamId": "15",
+      "position": "QB",
+      "market": "rushingYards",
+      "line": 25,
+      "label": "25+ rushing yards",
+      "projection": 22.5,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        7,
+        2,
+        37,
+        74,
+        11,
+        56
+      ],
+      "researchScore": 48,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Not enough recent opportunity.",
+        "Research score below the 55/100 minimum.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 58.51666666666667,
+        "matchup": 50.98423347869843,
+        "gameScript": 50,
+        "efficiency": 49.843068716349876,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 31.2; last three listed: 15.3.",
+        "Cleared 25 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: carries 3.7 per game.",
+        "Recent snap share 100%; target share 0%.",
+        "Opponent QB opportunity allowance / league baseline: 1.03x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0,
+        "carries": 3.6666666666666665,
+        "passingAttempts": 26,
+        "targetShare": 0,
+        "snapShare": 100,
+        "status": "RES",
+        "defenseRatio": 1.0328077826232809
+      }
+    },
+    {
+      "id": "nflverse:00-0039868:receptions:2",
+      "athleteId": "nflverse:00-0039868",
+      "player": "Troy Franklin",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receptions",
+      "line": 2,
+      "label": "2+ receptions",
+      "projection": 1.2,
+      "sampleGames": 6,
+      "historicalHits": 1,
+      "recentValues": [
+        1,
+        0,
+        3,
+        1,
+        0,
+        1
+      ],
+      "researchScore": 48,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Not enough recent opportunity.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 51.92711111111112,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 45,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 1.0; last three listed: 1.3.",
+        "Cleared 2 in 1/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 2.3 per game.",
+        "Recent snap share 38.7%; target share 6.8%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 2.3333333333333335,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 6.8382352941176325,
+        "snapShare": 38.666666666666664,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0037666:receivingYards:25",
+      "athleteId": "nflverse:00-0037666",
+      "player": "Jalen Tolbert",
+      "teamId": "15",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 19.3,
+      "sampleGames": 6,
+      "historicalHits": 1,
+      "recentValues": [
+        0,
+        17,
+        49,
+        8,
+        22,
+        0
+      ],
+      "researchScore": 48,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Not enough recent opportunity.",
+        "Not enough offensive snaps.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 46.13777777777777,
+        "matchup": 50.09288446181651,
+        "gameScript": 50,
+        "efficiency": 43.15723513474231,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 16.0; last three listed: 22.0.",
+        "Cleared 25 in 1/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 1.3 per game.",
+        "Recent snap share 20%; target share 3.9%.",
+        "Opponent WR opportunity allowance / league baseline: 1.00x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Observed offensive snap participation is low.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 1.3333333333333333,
+        "carries": 0,
+        "passingAttempts": 0,
+        "targetShare": 3.9267676767676765,
+        "snapShare": 20,
+        "status": "unverified",
+        "defenseRatio": 1.003096148727217
+      }
+    },
+    {
+      "id": "nflverse:00-0040730:receivingYards:50",
+      "athleteId": "nflverse:00-0040730",
+      "player": "RJ Harvey",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receivingYards",
+      "line": 50,
+      "label": "50+ receiving yards",
+      "projection": 31.9,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        54,
+        31,
+        0,
+        68,
+        41,
+        23
+      ],
+      "researchScore": 47,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Not enough recent opportunity.",
+        "Not enough offensive snaps.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 51.58911111111111,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 58.861120246028605,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 36.2; last three listed: 28.3.",
+        "Cleared 50 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 2.3 per game.",
+        "Recent snap share 34.3%; target share 9.7%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "Week-specific injury report: Questionable; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Observed offensive snap participation is low.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 2.3333333333333335,
+        "carries": 4,
+        "passingAttempts": 0,
+        "targetShare": 9.73737373737375,
+        "snapShare": 34.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0038976:receivingYards:25",
+      "athleteId": "nflverse:00-0038976",
+      "player": "Marvin Mims Jr.",
+      "teamId": "7",
+      "position": "WR",
+      "market": "receivingYards",
+      "line": 25,
+      "label": "25+ receiving yards",
+      "projection": 15,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        0,
+        36,
+        0,
+        10,
+        53,
+        13
+      ],
+      "researchScore": 47,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Not enough recent opportunity.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 48.477777777777774,
+        "matchup": 42.72012776867146,
+        "gameScript": 50,
+        "efficiency": 43.42281277900118,
+        "context": 50
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 18.7; last three listed: 12.0.",
+        "Cleared 25 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 1.3 per game.",
+        "Recent snap share unknown; target share 4%.",
+        "Opponent WR opportunity allowance / league baseline: 0.76x (11 opponent games).",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 1.3333333333333333,
+        "carries": 1,
+        "passingAttempts": 0,
+        "targetShare": 4.044117647058823,
+        "snapShare": null,
+        "status": "unverified",
+        "defenseRatio": 0.7573375922890486
+      }
+    },
+    {
+      "id": "nflverse:00-0040730:receptions:3",
+      "athleteId": "nflverse:00-0040730",
+      "player": "RJ Harvey",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receptions",
+      "line": 3,
+      "label": "3+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 4,
+      "recentValues": [
+        2,
+        3,
+        0,
+        10,
+        6,
+        4
+      ],
+      "researchScore": 46,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Not enough recent opportunity.",
+        "Not enough offensive snaps.",
+        "Research score below the 55/100 minimum.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 51.58911111111111,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 53.25303755564008,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 4.2; last three listed: 1.7.",
+        "Cleared 3 in 4/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 2.3 per game.",
+        "Recent snap share 34.3%; target share 9.7%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "Week-specific injury report: Questionable; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Observed offensive snap participation is low.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 2.3333333333333335,
+        "carries": 4,
+        "passingAttempts": 0,
+        "targetShare": 9.73737373737375,
+        "snapShare": 34.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0040730:receptions:4",
+      "athleteId": "nflverse:00-0040730",
+      "player": "RJ Harvey",
+      "teamId": "7",
+      "position": "RB",
+      "market": "receptions",
+      "line": 4,
+      "label": "4+ receptions",
+      "projection": 2.8,
+      "sampleGames": 6,
+      "historicalHits": 3,
+      "recentValues": [
+        2,
+        3,
+        0,
+        10,
+        6,
+        4
+      ],
+      "researchScore": 46,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Not enough recent opportunity.",
+        "Not enough offensive snaps.",
+        "Research score below the 55/100 minimum.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 51.58911111111111,
+        "matchup": 51.15018580621771,
+        "gameScript": 50,
+        "efficiency": 53.25303755564008,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 4.2; last three listed: 1.7.",
+        "Cleared 4 in 3/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: targets 2.3 per game.",
+        "Recent snap share 34.3%; target share 9.7%.",
+        "Opponent RB opportunity allowance / league baseline: 1.04x (11 opponent games).",
+        "Roster availability: RES — nflverse season roster status.",
+        "Week-specific injury report: Questionable; practice: Full Participation in Practice (report row undated; observed in pregame fetch)."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Observed offensive snap participation is low.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 2.3333333333333335,
+        "carries": 4,
+        "passingAttempts": 0,
+        "targetShare": 9.73737373737375,
+        "snapShare": 34.333333333333336,
+        "status": "RES",
+        "defenseRatio": 1.0383395268739237
+      }
+    },
+    {
+      "id": "nflverse:00-0036158:rushingYards:25",
+      "athleteId": "nflverse:00-0036158",
+      "player": "J.K. Dobbins",
+      "teamId": "7",
+      "position": "RB",
+      "market": "rushingYards",
+      "line": 25,
+      "label": "25+ rushing yards",
+      "projection": 17.9,
+      "sampleGames": 6,
+      "historicalHits": 2,
+      "recentValues": [
+        0,
+        18,
+        13,
+        23,
+        41,
+        68
+      ],
+      "researchScore": 45,
+      "grade": "PASS",
+      "decisionReasons": [
+        "Player officially unavailable.",
+        "Not enough recent opportunity.",
+        "Not enough offensive snaps.",
+        "Fewer than three recent clears of this threshold.",
+        "Research score below the 55/100 minimum.",
+        "Historical clears insufficient for this alternate line.",
+        "Historical weighted mean is below the line."
+      ],
+      "factors": {
+        "usage": 46.262,
+        "matchup": 52.898812157516765,
+        "gameScript": 50,
+        "efficiency": 51.68166673697782,
+        "context": 0
+      },
+      "evidence": [
+        "Listed in ESPN game box scores for 6 earlier games.",
+        "Last 6 listed averages: 27.2; last three listed: 10.3.",
+        "Cleared 25 in 2/6 listed games (descriptive, not a probability).",
+        "No verified opponent positional allowance sample.",
+        "nflverse last-3 listed games: carries 4.0 per game.",
+        "Recent snap share 12.3%; target share 1%.",
+        "Opponent RB opportunity allowance / league baseline: 1.10x (11 opponent games).",
+        "Roster availability: CUT — nflverse season roster status.",
+        "No matched current-week injury report. This does NOT confirm the player is active."
+      ],
+      "risks": [
+        "A game absent from a player's statistical category may not be a true zero; listed-game averages can overstate production.",
+        "No sportsbook odds or independently calibrated probability. Research score is NOT hit probability.",
+        "Route participation, verified starter status, game-day actives and weather remain unconnected.",
+        "Player listed OUT in the report; automatically PASS.",
+        "Observed opportunity is below the minimum threshold for this market.",
+        "Observed offensive snap participation is low.",
+        "Matching nflverse stats to ESPN uses unique player name + team; check transfers or duplicate names."
+      ],
+      "calibratedProbability": null,
+      "fairOdds": null,
+      "intelligence": {
+        "source": "nflverse weekly stats/snap counts/injuries",
+        "sampleGames": 6,
+        "targets": 0.3333333333333333,
+        "carries": 4,
+        "passingAttempts": 0,
+        "targetShare": 0.9803921568627466,
+        "snapShare": 12.333333333333334,
+        "status": "CUT",
+        "defenseRatio": 1.0966270719172255
+      }
+    }
+  ],
+  "playerSimulation": {
+    "gameId": "401873103",
+    "modelVersion": "nfl-usage-opportunity-monte-carlo-v0.1",
+    "runs": 30000,
+    "seed": 1888479392,
+    "modelStatus": "UNCALIBRATED",
+    "inputSeason": 2026,
+    "inputWeek": 13,
+    "props": [
+      {
+        "id": "nflverse:00-0041496:rushingYards:25",
+        "player": "Jonah Coleman",
+        "market": "rushingYards",
+        "line": 25,
+        "rawModelHitRate": 0.974,
+        "simulatedMean": 68.7,
+        "p10": 36,
+        "p50": 65,
+        "p90": 106,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041523:receptions:2",
+        "player": "Caleb Douglas",
+        "market": "receptions",
+        "line": 2,
+        "rawModelHitRate": 0.9092,
+        "simulatedMean": 4.3,
+        "p10": 2,
+        "p50": 4,
+        "p90": 7,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0037252:receptions:2",
+        "player": "Greg Dulcich",
+        "market": "receptions",
+        "line": 2,
+        "rawModelHitRate": 0.8796,
+        "simulatedMean": 3.9,
+        "p10": 1,
+        "p50": 4,
+        "p90": 7,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041523:receivingYards:25",
+        "player": "Caleb Douglas",
+        "market": "receivingYards",
+        "line": 25,
+        "rawModelHitRate": 0.8688,
+        "simulatedMean": 70.5,
+        "p10": 20,
+        "p50": 63,
+        "p90": 130,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0040198:receptions:2",
+        "player": "Ollie Gordon II",
+        "market": "receptions",
+        "line": 2,
+        "rawModelHitRate": 0.8551,
+        "simulatedMean": 3.6,
+        "p10": 1,
+        "p50": 3,
+        "p90": 6,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0040198:rushingYards:25",
+        "player": "Ollie Gordon II",
+        "market": "rushingYards",
+        "line": 25,
+        "rawModelHitRate": 0.8152,
+        "simulatedMean": 43,
+        "p10": 19,
+        "p50": 40,
+        "p90": 71,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041496:receptions:2",
+        "player": "Jonah Coleman",
+        "market": "receptions",
+        "line": 2,
+        "rawModelHitRate": 0.8058,
+        "simulatedMean": 3.2,
+        "p10": 1,
+        "p50": 3,
+        "p90": 6,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041523:receptions:3",
+        "player": "Caleb Douglas",
+        "market": "receptions",
+        "line": 3,
+        "rawModelHitRate": 0.776,
+        "simulatedMean": 4.3,
+        "p10": 2,
+        "p50": 4,
+        "p90": 7,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041496:rushingYards:50",
+        "player": "Jonah Coleman",
+        "market": "rushingYards",
+        "line": 50,
+        "rawModelHitRate": 0.7354,
+        "simulatedMean": 68.7,
+        "p10": 36,
+        "p50": 65,
+        "p90": 106,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0037252:receptions:3",
+        "player": "Greg Dulcich",
+        "market": "receptions",
+        "line": 3,
+        "rawModelHitRate": 0.7175,
+        "simulatedMean": 3.9,
+        "p10": 1,
+        "p50": 4,
+        "p90": 7,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0037252:receivingYards:25",
+        "player": "Greg Dulcich",
+        "market": "receivingYards",
+        "line": 25,
+        "rawModelHitRate": 0.6881,
+        "simulatedMean": 40.3,
+        "p10": 10,
+        "p50": 36,
+        "p90": 76,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041523:receivingYards:50",
+        "player": "Caleb Douglas",
+        "market": "receivingYards",
+        "line": 50,
+        "rawModelHitRate": 0.638,
+        "simulatedMean": 70.5,
+        "p10": 20,
+        "p50": 63,
+        "p90": 130,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0040134:receptions:2",
+        "player": "Pat Bryant",
+        "market": "receptions",
+        "line": 2,
+        "rawModelHitRate": 0.6348,
+        "simulatedMean": 2.2,
+        "p10": 0,
+        "p50": 2,
+        "p90": 4,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041496:receptions:3",
+        "player": "Jonah Coleman",
+        "market": "receptions",
+        "line": 3,
+        "rawModelHitRate": 0.6019,
+        "simulatedMean": 3.2,
+        "p10": 1,
+        "p50": 3,
+        "p90": 6,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0036613:receptions:2",
+        "player": "Jaylen Waddle",
+        "market": "receptions",
+        "line": 2,
+        "rawModelHitRate": 0.5885,
+        "simulatedMean": 2,
+        "p10": 0,
+        "p50": 2,
+        "p90": 4,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0034348:receptions:2",
+        "player": "Courtland Sutton",
+        "market": "receptions",
+        "line": 2,
+        "rawModelHitRate": 0.5588,
+        "simulatedMean": 1.9,
+        "p10": 0,
+        "p50": 2,
+        "p90": 4,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0039732:passingYards:150",
+        "player": "Bo Nix",
+        "market": "passingYards",
+        "line": 150,
+        "rawModelHitRate": 0.5322,
+        "simulatedMean": 163.5,
+        "p10": 86,
+        "p50": 155,
+        "p90": 253,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0037252:receptions:4",
+        "player": "Greg Dulcich",
+        "market": "receptions",
+        "line": 4,
+        "rawModelHitRate": 0.5295,
+        "simulatedMean": 3.9,
+        "p10": 1,
+        "p50": 4,
+        "p90": 7,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0040134:receivingYards:25",
+        "player": "Pat Bryant",
+        "market": "receivingYards",
+        "line": 25,
+        "rawModelHitRate": 0.5082,
+        "simulatedMean": 30.2,
+        "p10": 0,
+        "p50": 25,
+        "p90": 64,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0033881:receptions:2",
+        "player": "Evan Engram",
+        "market": "receptions",
+        "line": 2,
+        "rawModelHitRate": 0.5042,
+        "simulatedMean": 1.7,
+        "p10": 0,
+        "p50": 2,
+        "p90": 4,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041496:receivingYards:25",
+        "player": "Jonah Coleman",
+        "market": "receivingYards",
+        "line": 25,
+        "rawModelHitRate": 0.453,
+        "simulatedMean": 25.7,
+        "p10": 5,
+        "p50": 22,
+        "p90": 50,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0039732:passingTds:1",
+        "player": "Bo Nix",
+        "market": "passingTds",
+        "line": 1,
+        "rawModelHitRate": 0.4467,
+        "simulatedMean": 0.6,
+        "p10": 0,
+        "p50": 0,
+        "p90": 2,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0036613:receivingYards:25",
+        "player": "Jaylen Waddle",
+        "market": "receivingYards",
+        "line": 25,
+        "rawModelHitRate": 0.4207,
+        "simulatedMean": 24.9,
+        "p10": 0,
+        "p50": 20,
+        "p90": 54,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0041496:receptions:4",
+        "player": "Jonah Coleman",
+        "market": "receptions",
+        "line": 4,
+        "rawModelHitRate": 0.3955,
+        "simulatedMean": 3.2,
+        "p10": 1,
+        "p50": 3,
+        "p90": 6,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0040134:receptions:3",
+        "player": "Pat Bryant",
+        "market": "receptions",
+        "line": 3,
+        "rawModelHitRate": 0.3785,
+        "simulatedMean": 2.2,
+        "p10": 0,
+        "p50": 2,
+        "p90": 4,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0034348:receivingYards:25",
+        "player": "Courtland Sutton",
+        "market": "receivingYards",
+        "line": 25,
+        "rawModelHitRate": 0.3532,
+        "simulatedMean": 21.4,
+        "p10": 0,
+        "p50": 17,
+        "p90": 47,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0040198:rushingYards:50",
+        "player": "Ollie Gordon II",
+        "market": "rushingYards",
+        "line": 50,
+        "rawModelHitRate": 0.3312,
+        "simulatedMean": 43,
+        "p10": 19,
+        "p50": 40,
+        "p90": 71,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0036613:receptions:3",
+        "player": "Jaylen Waddle",
+        "market": "receptions",
+        "line": 3,
+        "rawModelHitRate": 0.3288,
+        "simulatedMean": 2,
+        "p10": 0,
+        "p50": 2,
+        "p90": 4,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0034348:receptions:3",
+        "player": "Courtland Sutton",
+        "market": "receptions",
+        "line": 3,
+        "rawModelHitRate": 0.2999,
+        "simulatedMean": 1.9,
+        "p10": 0,
+        "p50": 2,
+        "p90": 4,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0039732:passingYards:200",
+        "player": "Bo Nix",
+        "market": "passingYards",
+        "line": 200,
+        "rawModelHitRate": 0.2602,
+        "simulatedMean": 163.5,
+        "p10": 86,
+        "p50": 155,
+        "p90": 253,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      },
+      {
+        "id": "nflverse:00-0036613:receptions:4",
+        "player": "Jaylen Waddle",
+        "market": "receptions",
+        "line": 4,
+        "rawModelHitRate": 0.1549,
+        "simulatedMean": 2,
+        "p10": 0,
+        "p50": 2,
+        "p90": 4,
+        "historicalWeeks": 6,
+        "modelStatus": "UNCALIBRATED"
+      }
+    ],
+    "joint": null,
+    "assumptions": [
+      "Uses only regular-season weekly stat lines before the fixture week.",
+      "Shared pace and complementary pass/run scripts drive correlated team opportunities.",
+      "A team's pass attempts are distributed across modeled receivers and an untracked-other bucket; receptions and yards follow target draws.",
+      "A team's carry attempts are distributed across modeled rushers and an other bucket; quarterback passing yards equal modeled + untracked receiving yards.",
+      "Spread and total are bounded scenario inputs when provided, not independently validated signals."
+    ],
+    "limitations": [
+      "UNCALIBRATED: raw simulated hit rates must not be interpreted as verified true probabilities or fair sportsbook odds.",
+      "No verified game-day actives, routes, weather, red-zone targets, receiver TD allocation, or offensive line grades.",
+      "Zero/missing stat distinctions, changing roles and opponent defensive efficiency remain imperfect.",
+      "Sampling variance is not model uncertainty. Thirty thousand draws cannot fix biased assumptions."
+    ],
+    "status": "READY",
+    "quarterbackQuality": {
+      "home": "RECENT_STARTER",
+      "away": "RECENT_REPLACEMENT"
+    }
+  },
+  "gameMarkets": {
+    "status": "READY",
+    "modelStatus": "UNCALIBRATED",
+    "runs": 30000,
+    "seed": 2405425202,
+    "home": "DEN",
+    "away": "MIA",
+    "homeProjected": 19.5,
+    "awayProjected": 16,
+    "totalProjected": 35.4,
+    "marginProjected": 3.5,
+    "injuryEffects": [
+      {
+        "team": "DEN",
+        "lostPoints": 0.8,
+        "players": [
+          "J.K. Dobbins",
+          "RJ Harvey"
+        ]
+      },
+      {
+        "team": "MIA",
+        "lostPoints": 1.8,
+        "players": [
+          "De'Von Achane",
+          "Malik Washington"
+        ]
+      }
+    ],
+    "sampleGames": {
+      "home": 8,
+      "away": 8
+    },
+    "markets": [
+      {
+        "id": "401873103:moneyline:home:na",
+        "market": "moneyline",
+        "side": "home",
+        "line": null,
+        "label": "DEN moneyline",
+        "rawRate": 0.6654
+      },
+      {
+        "id": "401873103:moneyline:away:na",
+        "market": "moneyline",
+        "side": "away",
+        "line": null,
+        "label": "MIA moneyline",
+        "rawRate": 0.3344
+      },
+      {
+        "id": "401873103:spread:home:-13.5",
+        "market": "spread",
+        "side": "home",
+        "line": -13.5,
+        "label": "DEN -13.5",
+        "rawRate": 0.1147
+      },
+      {
+        "id": "401873103:spread:away:13.5",
+        "market": "spread",
+        "side": "away",
+        "line": 13.5,
+        "label": "MIA +13.5",
+        "rawRate": 0.8853
+      },
+      {
+        "id": "401873103:spread:home:-10.5",
+        "market": "spread",
+        "side": "home",
+        "line": -10.5,
+        "label": "DEN -10.5",
+        "rawRate": 0.201
+      },
+      {
+        "id": "401873103:spread:away:10.5",
+        "market": "spread",
+        "side": "away",
+        "line": 10.5,
+        "label": "MIA +10.5",
+        "rawRate": 0.799
+      },
+      {
+        "id": "401873103:spread:home:-7.5",
+        "market": "spread",
+        "side": "home",
+        "line": -7.5,
+        "label": "DEN -7.5",
+        "rawRate": 0.3174
+      },
+      {
+        "id": "401873103:spread:away:7.5",
+        "market": "spread",
+        "side": "away",
+        "line": 7.5,
+        "label": "MIA +7.5",
+        "rawRate": 0.6826
+      },
+      {
+        "id": "401873103:spread:home:-3.5",
+        "market": "spread",
+        "side": "home",
+        "line": -3.5,
+        "label": "DEN -3.5",
+        "rawRate": 0.5039
+      },
+      {
+        "id": "401873103:spread:away:3.5",
+        "market": "spread",
+        "side": "away",
+        "line": 3.5,
+        "label": "MIA +3.5",
+        "rawRate": 0.4961
+      },
+      {
+        "id": "401873103:spread:home:-0.5",
+        "market": "spread",
+        "side": "home",
+        "line": -0.5,
+        "label": "DEN -0.5",
+        "rawRate": 0.6654
+      },
+      {
+        "id": "401873103:spread:away:0.5",
+        "market": "spread",
+        "side": "away",
+        "line": 0.5,
+        "label": "MIA +0.5",
+        "rawRate": 0.3346
+      },
+      {
+        "id": "401873103:spread:home:0.5",
+        "market": "spread",
+        "side": "home",
+        "line": 0.5,
+        "label": "DEN +0.5",
+        "rawRate": 0.6656
+      },
+      {
+        "id": "401873103:spread:away:-0.5",
+        "market": "spread",
+        "side": "away",
+        "line": -0.5,
+        "label": "MIA -0.5",
+        "rawRate": 0.3344
+      },
+      {
+        "id": "401873103:spread:home:3.5",
+        "market": "spread",
+        "side": "home",
+        "line": 3.5,
+        "label": "DEN +3.5",
+        "rawRate": 0.7989
+      },
+      {
+        "id": "401873103:spread:away:-3.5",
+        "market": "spread",
+        "side": "away",
+        "line": -3.5,
+        "label": "MIA -3.5",
+        "rawRate": 0.2011
+      },
+      {
+        "id": "401873103:spread:home:7.5",
+        "market": "spread",
+        "side": "home",
+        "line": 7.5,
+        "label": "DEN +7.5",
+        "rawRate": 0.9028
+      },
+      {
+        "id": "401873103:spread:away:-7.5",
+        "market": "spread",
+        "side": "away",
+        "line": -7.5,
+        "label": "MIA -7.5",
+        "rawRate": 0.0972
+      },
+      {
+        "id": "401873103:spread:home:10.5",
+        "market": "spread",
+        "side": "home",
+        "line": 10.5,
+        "label": "DEN +10.5",
+        "rawRate": 0.9514
+      },
+      {
+        "id": "401873103:spread:away:-10.5",
+        "market": "spread",
+        "side": "away",
+        "line": -10.5,
+        "label": "MIA -10.5",
+        "rawRate": 0.0486
+      },
+      {
+        "id": "401873103:spread:home:13.5",
+        "market": "spread",
+        "side": "home",
+        "line": 13.5,
+        "label": "DEN +13.5",
+        "rawRate": 0.9784
+      },
+      {
+        "id": "401873103:spread:away:-13.5",
+        "market": "spread",
+        "side": "away",
+        "line": -13.5,
+        "label": "MIA -13.5",
+        "rawRate": 0.0216
+      },
+      {
+        "id": "401873103:total:over:30.5",
+        "market": "total",
+        "side": "over",
+        "line": 30.5,
+        "label": "Over 30.5",
+        "rawRate": 0.6528
+      },
+      {
+        "id": "401873103:total:under:30.5",
+        "market": "total",
+        "side": "under",
+        "line": 30.5,
+        "label": "Under 30.5",
+        "rawRate": 0.3472
+      },
+      {
+        "id": "401873103:total:over:35.5",
+        "market": "total",
+        "side": "over",
+        "line": 35.5,
+        "label": "Over 35.5",
+        "rawRate": 0.4839
+      },
+      {
+        "id": "401873103:total:under:35.5",
+        "market": "total",
+        "side": "under",
+        "line": 35.5,
+        "label": "Under 35.5",
+        "rawRate": 0.5161
+      },
+      {
+        "id": "401873103:total:over:40.5",
+        "market": "total",
+        "side": "over",
+        "line": 40.5,
+        "label": "Over 40.5",
+        "rawRate": 0.3306
+      },
+      {
+        "id": "401873103:total:under:40.5",
+        "market": "total",
+        "side": "under",
+        "line": 40.5,
+        "label": "Under 40.5",
+        "rawRate": 0.6694
+      },
+      {
+        "id": "401873103:total:over:45.5",
+        "market": "total",
+        "side": "over",
+        "line": 45.5,
+        "label": "Over 45.5",
+        "rawRate": 0.1938
+      },
+      {
+        "id": "401873103:total:under:45.5",
+        "market": "total",
+        "side": "under",
+        "line": 45.5,
+        "label": "Under 45.5",
+        "rawRate": 0.8062
+      },
+      {
+        "id": "401873103:total:over:50.5",
+        "market": "total",
+        "side": "over",
+        "line": 50.5,
+        "label": "Over 50.5",
+        "rawRate": 0.103
+      },
+      {
+        "id": "401873103:total:under:50.5",
+        "market": "total",
+        "side": "under",
+        "line": 50.5,
+        "label": "Under 50.5",
+        "rawRate": 0.897
+      },
+      {
+        "id": "401873103:total:over:55.5",
+        "market": "total",
+        "side": "over",
+        "line": 55.5,
+        "label": "Over 55.5",
+        "rawRate": 0.0482
+      },
+      {
+        "id": "401873103:total:under:55.5",
+        "market": "total",
+        "side": "under",
+        "line": 55.5,
+        "label": "Under 55.5",
+        "rawRate": 0.9518
+      },
+      {
+        "id": "401873103:total:over:60.5",
+        "market": "total",
+        "side": "over",
+        "line": 60.5,
+        "label": "Over 60.5",
+        "rawRate": 0.0213
+      },
+      {
+        "id": "401873103:total:under:60.5",
+        "market": "total",
+        "side": "under",
+        "line": 60.5,
+        "label": "Under 60.5",
+        "rawRate": 0.9787
+      }
+    ],
+    "notes": [
+      "All game and player outcomes share one indexed 30,000-trial NFL game state.",
+      "Team score shocks use sampled quarterback TDs, passing/rushing yardage, shared pace and same-game scoring conditions.",
+      "Team-score injury point adjustments and game residual dispersion are research heuristics awaiting walk-forward calibration.",
+      "Historical score-driven team model. Current opponent form and home-field are weighted research inputs.",
+      "Tied simulated scores are usually resolved by an uncalibrated overtime heuristic; rare ties remain.",
+      "Absence adjustments are heuristic; player replacements and game-day activations are not verified.",
+      "Uncalibrated raw frequencies are not fair odds, BetMGM prices, or verified betting edges."
+    ],
+    "trainedScores": {
+      "version": "nfl-score-regression-trained-v1",
+      "status": "TRAINED",
+      "trainingGames": 739,
+      "latestSeason": 2026,
+      "latestWeek": 12,
+      "leaguePointsPerTeam": 22.66,
+      "recencyWeight": 0.75,
+      "homeAdvantage": 1,
+      "scoreResidualStd": 9.51,
+      "sharedScoreStd": 1.86,
+      "notes": [
+        "Fit recency shrinkage, home edge, league points and residual variance to actual earlier-season games.",
+        "Chronological examples exclude the target week; prior completed weeks may update the live training set.",
+        "Training fit does NOT establish calibrated ML/spread/total outcome probabilities."
+      ]
+    },
+    "quarterbacks": {
+      "home": {
+        "team": "DEN",
+        "week": 13,
+        "currentId": "00-0039732",
+        "currentName": "Bo Nix",
+        "observedStarts": 11,
+        "latestGameWeek": 12,
+        "historicalLeaderId": "00-0039732",
+        "status": "RECENT_STARTER",
+        "sampleGames": 11
+      },
+      "away": {
+        "team": "MIA",
+        "week": 13,
+        "currentId": "00-0040014",
+        "currentName": "Kyle McCord",
+        "observedStarts": 3,
+        "latestGameWeek": 12,
+        "historicalLeaderId": "00-0038128",
+        "status": "RECENT_REPLACEMENT",
+        "sampleGames": 11
+      }
+    },
+    "projectionQuality": "NORMAL"
+  },
+  "sharedDraws": true,
+  "archiveHash": "70cd2a05d2b437cf7e53c6e554077d76442a313984b620e3d45ee02d729f267e"
+}
