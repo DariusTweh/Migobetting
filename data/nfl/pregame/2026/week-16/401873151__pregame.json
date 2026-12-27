@@ -1,0 +1,817 @@
+{
+  "schemaVersion": 1,
+  "snapshotKind": "pregame",
+  "capturedAt": "2026-12-27T05:54:46.253Z",
+  "fetchedAt": "2026-12-27T05:54:46.212Z",
+  "kickoffAt": "2026-12-27T18:00Z",
+  "sourceUrl": "https://migobetting.vercel.app/api/nfl?eventId=401873151",
+  "workflowGitSha": "8d4356485b2ade66e6f8b41a858ad7d5bb7860d6",
+  "productionModelVersion": "migo-nfl-prop-research-v1+nflverse-usage-v2",
+  "game": {
+    "id": "401873151",
+    "kickoff": "2026-12-27T18:00Z",
+    "home": {
+      "id": "20",
+      "name": "New York Jets",
+      "abbreviation": "NYJ",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+      "record": "5-9",
+      "score": 0
+    },
+    "away": {
+      "id": "17",
+      "name": "New England Patriots",
+      "abbreviation": "NE",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+      "record": "8-6",
+      "score": 0
+    },
+    "status": "scheduled",
+    "week": 16,
+    "season": 2026,
+    "statusLabel": "12/27 - 1:00 PM EST",
+    "spreadDetails": "NYJ -2.5",
+    "overUnder": 40.5
+  },
+  "coverage": {
+    "completedGames": 0,
+    "playerLines": 0,
+    "homeHistory": 0,
+    "awayHistory": 0,
+    "note": "ESPN listed box scores only; snap/route, injury, weather and sportsbook feeds not connected."
+  },
+  "supplementalCoverage": {
+    "stats": "unavailable",
+    "snaps": "available",
+    "injuries": "available",
+    "statsRows": 0,
+    "snapsRows": 20917,
+    "injuryRows": 340,
+    "season": 2026,
+    "week": 16,
+    "attribution": "nflverse/nflverse-data (CC BY 4.0)",
+    "sourceWarnings": [
+      "stats: nflverse source larger than expected"
+    ],
+    "rosters": "available",
+    "schedules": "available",
+    "unavailableCount": 51,
+    "scoredGamesCount": 224
+  },
+  "unavailablePlayers": [
+    {
+      "id": "00-0034828",
+      "name": "Harold Landry III",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0035676",
+      "name": "A.J. Brown",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0036198",
+      "name": "Mike Onwenu",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0036427",
+      "name": "Tyler Johnson",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0036534",
+      "name": "Shane Zylstra",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0036843",
+      "name": "Isaiahh Loudermilk",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0036885",
+      "name": "Tre Brown",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0037431",
+      "name": "Kingsley Jonathan",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0038108",
+      "name": "Bailey Zappe",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0038223",
+      "name": "Liam Fornadel",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0038720",
+      "name": "Julian Hill",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039158",
+      "name": "Blake Freeland",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039246",
+      "name": "Darrian Dalcourt",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039284",
+      "name": "Braiden McGregor",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039285",
+      "name": "Jarius Monroe",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039510",
+      "name": "Casey Rogers",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0039644",
+      "name": "Isaiah Iton",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040186",
+      "name": "Francisco Mauigoa",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040196",
+      "name": "Tyler Baron",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040247",
+      "name": "Junior Bergen",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040252",
+      "name": "Kobee Minor",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040324",
+      "name": "Cam Camper",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040446",
+      "name": "Joseph Michalski",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040499",
+      "name": "Keenan Garber",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040564",
+      "name": "Jack Conley",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040565",
+      "name": "Brandon Crossley",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040570",
+      "name": "Jeremiah Webb",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040582",
+      "name": "Arian Smith",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040593",
+      "name": "Mehki Butler",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040734",
+      "name": "TreVeyon Henderson",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0040937",
+      "name": "Dominic Richardson",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041010",
+      "name": "Tanner Wall",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041012",
+      "name": "Anthony Dunn",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041097",
+      "name": "Anez Cooper",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041199",
+      "name": "Caullin Lacy",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041202",
+      "name": "Nathan Voorhis",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041237",
+      "name": "Chase Curtis",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041238",
+      "name": "Xavier Hill",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041239",
+      "name": "Chip Trayanum",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041321",
+      "name": "Khalil Jacobs",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041322",
+      "name": "Jimmy Kibble",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041323",
+      "name": "Myles Montgomery",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041324",
+      "name": "JonDarius Morgan",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041327",
+      "name": "Cody Hardy",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041402",
+      "name": "Quintayvious Hutchins",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041405",
+      "name": "Peter Manuma",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041412",
+      "name": "Xavier Holmes",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041507",
+      "name": "Courtland Ford",
+      "team": "NYJ",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041541",
+      "name": "Caleb Lomu",
+      "team": "NE",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041577",
+      "name": "Connor Hulstein",
+      "team": "NYJ",
+      "status": "RES",
+      "source": "nflverse season roster status"
+    },
+    {
+      "id": "00-0041586",
+      "name": "Eric Butler",
+      "team": "NE",
+      "status": "CUT",
+      "source": "nflverse season roster status"
+    }
+  ],
+  "playerPicks": [],
+  "playerSimulation": {
+    "gameId": "401873151",
+    "modelVersion": "nfl-usage-opportunity-monte-carlo-v0.1",
+    "runs": 30000,
+    "seed": 154031629,
+    "modelStatus": "UNCALIBRATED",
+    "inputSeason": 2026,
+    "inputWeek": 16,
+    "props": [],
+    "joint": null,
+    "assumptions": [
+      "Uses only regular-season weekly stat lines before the fixture week.",
+      "Shared pace and complementary pass/run scripts drive correlated team opportunities.",
+      "A team's pass attempts are distributed across modeled receivers and an untracked-other bucket; receptions and yards follow target draws.",
+      "A team's carry attempts are distributed across modeled rushers and an other bucket; quarterback passing yards equal modeled + untracked receiving yards.",
+      "Spread and total are bounded scenario inputs when provided, not independently validated signals."
+    ],
+    "limitations": [
+      "UNCALIBRATED: raw simulated hit rates must not be interpreted as verified true probabilities or fair sportsbook odds.",
+      "No verified game-day actives, routes, weather, red-zone targets, receiver TD allocation, or offensive line grades.",
+      "Zero/missing stat distinctions, changing roles and opponent defensive efficiency remain imperfect.",
+      "Sampling variance is not model uncertainty. Thirty thousand draws cannot fix biased assumptions."
+    ],
+    "status": "PASS",
+    "reason": "Insufficient verified team QB/pass/run/snap history or ambiguous QB usage."
+  },
+  "gameMarkets": {
+    "status": "READY",
+    "modelStatus": "UNCALIBRATED",
+    "runs": 30000,
+    "seed": 970726511,
+    "home": "NYJ",
+    "away": "NE",
+    "homeProjected": 21.5,
+    "awayProjected": 19.3,
+    "totalProjected": 40.7,
+    "marginProjected": 2.2,
+    "injuryEffects": [
+      {
+        "team": "NYJ",
+        "lostPoints": 2,
+        "players": []
+      },
+      {
+        "team": "NE",
+        "lostPoints": 2,
+        "players": []
+      }
+    ],
+    "sampleGames": {
+      "home": 8,
+      "away": 8
+    },
+    "markets": [
+      {
+        "id": "401873151:moneyline:home:na",
+        "market": "moneyline",
+        "side": "home",
+        "line": null,
+        "label": "NYJ moneyline",
+        "rawRate": 0.5555
+      },
+      {
+        "id": "401873151:moneyline:away:na",
+        "market": "moneyline",
+        "side": "away",
+        "line": null,
+        "label": "NE moneyline",
+        "rawRate": 0.4444
+      },
+      {
+        "id": "401873151:spread:home:-13.5",
+        "market": "spread",
+        "side": "home",
+        "line": -13.5,
+        "label": "NYJ -13.5",
+        "rawRate": 0.2475
+      },
+      {
+        "id": "401873151:spread:away:13.5",
+        "market": "spread",
+        "side": "away",
+        "line": 13.5,
+        "label": "NE +13.5",
+        "rawRate": 0.7525
+      },
+      {
+        "id": "401873151:spread:home:-10.5",
+        "market": "spread",
+        "side": "home",
+        "line": -10.5,
+        "label": "NYJ -10.5",
+        "rawRate": 0.3106
+      },
+      {
+        "id": "401873151:spread:away:10.5",
+        "market": "spread",
+        "side": "away",
+        "line": 10.5,
+        "label": "NE +10.5",
+        "rawRate": 0.6894
+      },
+      {
+        "id": "401873151:spread:home:-7.5",
+        "market": "spread",
+        "side": "home",
+        "line": -7.5,
+        "label": "NYJ -7.5",
+        "rawRate": 0.3777
+      },
+      {
+        "id": "401873151:spread:away:7.5",
+        "market": "spread",
+        "side": "away",
+        "line": 7.5,
+        "label": "NE +7.5",
+        "rawRate": 0.6223
+      },
+      {
+        "id": "401873151:spread:home:-3.5",
+        "market": "spread",
+        "side": "home",
+        "line": -3.5,
+        "label": "NYJ -3.5",
+        "rawRate": 0.47
+      },
+      {
+        "id": "401873151:spread:away:3.5",
+        "market": "spread",
+        "side": "away",
+        "line": 3.5,
+        "label": "NE +3.5",
+        "rawRate": 0.53
+      },
+      {
+        "id": "401873151:spread:home:-0.5",
+        "market": "spread",
+        "side": "home",
+        "line": -0.5,
+        "label": "NYJ -0.5",
+        "rawRate": 0.5555
+      },
+      {
+        "id": "401873151:spread:away:0.5",
+        "market": "spread",
+        "side": "away",
+        "line": 0.5,
+        "label": "NE +0.5",
+        "rawRate": 0.4445
+      },
+      {
+        "id": "401873151:spread:home:0.5",
+        "market": "spread",
+        "side": "home",
+        "line": 0.5,
+        "label": "NYJ +0.5",
+        "rawRate": 0.5556
+      },
+      {
+        "id": "401873151:spread:away:-0.5",
+        "market": "spread",
+        "side": "away",
+        "line": -0.5,
+        "label": "NE -0.5",
+        "rawRate": 0.4444
+      },
+      {
+        "id": "401873151:spread:home:3.5",
+        "market": "spread",
+        "side": "home",
+        "line": 3.5,
+        "label": "NYJ +3.5",
+        "rawRate": 0.6327
+      },
+      {
+        "id": "401873151:spread:away:-3.5",
+        "market": "spread",
+        "side": "away",
+        "line": -3.5,
+        "label": "NE -3.5",
+        "rawRate": 0.3673
+      },
+      {
+        "id": "401873151:spread:home:7.5",
+        "market": "spread",
+        "side": "home",
+        "line": 7.5,
+        "label": "NYJ +7.5",
+        "rawRate": 0.7182
+      },
+      {
+        "id": "401873151:spread:away:-7.5",
+        "market": "spread",
+        "side": "away",
+        "line": -7.5,
+        "label": "NE -7.5",
+        "rawRate": 0.2818
+      },
+      {
+        "id": "401873151:spread:home:10.5",
+        "market": "spread",
+        "side": "home",
+        "line": 10.5,
+        "label": "NYJ +10.5",
+        "rawRate": 0.7755
+      },
+      {
+        "id": "401873151:spread:away:-10.5",
+        "market": "spread",
+        "side": "away",
+        "line": -10.5,
+        "label": "NE -10.5",
+        "rawRate": 0.2245
+      },
+      {
+        "id": "401873151:spread:home:13.5",
+        "market": "spread",
+        "side": "home",
+        "line": 13.5,
+        "label": "NYJ +13.5",
+        "rawRate": 0.8258
+      },
+      {
+        "id": "401873151:spread:away:-13.5",
+        "market": "spread",
+        "side": "away",
+        "line": -13.5,
+        "label": "NE -13.5",
+        "rawRate": 0.1742
+      },
+      {
+        "id": "401873151:total:over:30.5",
+        "market": "total",
+        "side": "over",
+        "line": 30.5,
+        "label": "Over 30.5",
+        "rawRate": 0.729
+      },
+      {
+        "id": "401873151:total:under:30.5",
+        "market": "total",
+        "side": "under",
+        "line": 30.5,
+        "label": "Under 30.5",
+        "rawRate": 0.271
+      },
+      {
+        "id": "401873151:total:over:35.5",
+        "market": "total",
+        "side": "over",
+        "line": 35.5,
+        "label": "Over 35.5",
+        "rawRate": 0.6191
+      },
+      {
+        "id": "401873151:total:under:35.5",
+        "market": "total",
+        "side": "under",
+        "line": 35.5,
+        "label": "Under 35.5",
+        "rawRate": 0.3809
+      },
+      {
+        "id": "401873151:total:over:40.5",
+        "market": "total",
+        "side": "over",
+        "line": 40.5,
+        "label": "Over 40.5",
+        "rawRate": 0.5081
+      },
+      {
+        "id": "401873151:total:under:40.5",
+        "market": "total",
+        "side": "under",
+        "line": 40.5,
+        "label": "Under 40.5",
+        "rawRate": 0.4919
+      },
+      {
+        "id": "401873151:total:over:45.5",
+        "market": "total",
+        "side": "over",
+        "line": 45.5,
+        "label": "Over 45.5",
+        "rawRate": 0.3909
+      },
+      {
+        "id": "401873151:total:under:45.5",
+        "market": "total",
+        "side": "under",
+        "line": 45.5,
+        "label": "Under 45.5",
+        "rawRate": 0.6091
+      },
+      {
+        "id": "401873151:total:over:50.5",
+        "market": "total",
+        "side": "over",
+        "line": 50.5,
+        "label": "Over 50.5",
+        "rawRate": 0.2859
+      },
+      {
+        "id": "401873151:total:under:50.5",
+        "market": "total",
+        "side": "under",
+        "line": 50.5,
+        "label": "Under 50.5",
+        "rawRate": 0.7141
+      },
+      {
+        "id": "401873151:total:over:55.5",
+        "market": "total",
+        "side": "over",
+        "line": 55.5,
+        "label": "Over 55.5",
+        "rawRate": 0.2001
+      },
+      {
+        "id": "401873151:total:under:55.5",
+        "market": "total",
+        "side": "under",
+        "line": 55.5,
+        "label": "Under 55.5",
+        "rawRate": 0.7999
+      },
+      {
+        "id": "401873151:total:over:60.5",
+        "market": "total",
+        "side": "over",
+        "line": 60.5,
+        "label": "Over 60.5",
+        "rawRate": 0.1328
+      },
+      {
+        "id": "401873151:total:under:60.5",
+        "market": "total",
+        "side": "under",
+        "line": 60.5,
+        "label": "Under 60.5",
+        "rawRate": 0.8672
+      }
+    ],
+    "notes": [
+      "Historical score-driven team model. Current opponent form and home-field are weighted research inputs.",
+      "Shared game-pace shocks link wins, margins and totals; no independent multiplication of market probabilities.",
+      "Tied simulated scores are usually resolved by an uncalibrated overtime heuristic; rare ties remain.",
+      "Absence adjustments are heuristic; player replacements and game-day activations are not verified.",
+      "Uncalibrated raw frequencies are not fair odds, BetMGM prices, or verified betting edges.",
+      "Quarterback replacement is not confirmed by recent starts; model uses wider score uncertainty and conservative team-score adjustment. This is NOT a verified starter forecast."
+    ],
+    "trainedScores": {
+      "version": "nfl-score-regression-trained-v1",
+      "status": "TRAINED",
+      "trainingGames": 784,
+      "latestSeason": 2026,
+      "latestWeek": 15,
+      "leaguePointsPerTeam": 22.68,
+      "recencyWeight": 0.75,
+      "homeAdvantage": 1,
+      "scoreResidualStd": 9.52,
+      "sharedScoreStd": 1.98,
+      "notes": [
+        "Fit recency shrinkage, home edge, league points and residual variance to actual earlier-season games.",
+        "Chronological examples exclude the target week; prior completed weeks may update the live training set.",
+        "Training fit does NOT establish calibrated ML/spread/total outcome probabilities."
+      ]
+    },
+    "quarterbacks": {
+      "home": {
+        "team": "NYJ",
+        "week": 16,
+        "currentId": null,
+        "currentName": null,
+        "observedStarts": 0,
+        "latestGameWeek": null,
+        "historicalLeaderId": null,
+        "status": "NO_TEAM_QB_HISTORY",
+        "sampleGames": 0
+      },
+      "away": {
+        "team": "NE",
+        "week": 16,
+        "currentId": null,
+        "currentName": null,
+        "observedStarts": 0,
+        "latestGameWeek": null,
+        "historicalLeaderId": null,
+        "status": "NO_TEAM_QB_HISTORY",
+        "sampleGames": 0
+      }
+    },
+    "projectionQuality": "LIMITED_QB"
+  },
+  "sharedDraws": false,
+  "archiveHash": "0543fc685d057eeee59ee3b2f014e707896dc10e801512943ed1c0f6161edd94"
+}
