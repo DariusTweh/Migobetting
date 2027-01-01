@@ -1,0 +1,343 @@
+{
+  "status": "COMPLETE",
+  "gameId": "401873156",
+  "season": 2026,
+  "week": 17,
+  "kickoffAt": "2027-01-01T01:15Z",
+  "capturedAt": "2026-12-31T16:29:06.385Z",
+  "fetchedAt": "2026-12-31T16:29:06.356Z",
+  "sourceRecordHash": "7b673ce20529551922c15e9c95686f1beb896973244a13e2a9540696ea7ef62e",
+  "gradedAt": "2027-01-01T12:54:05.698Z",
+  "scoringSource": "nflverse schedules/games.csv + stats_player_week_2026.csv",
+  "finalScore": {
+    "home": 37,
+    "away": 30
+  },
+  "gameMarkets": [
+    {
+      "id": "401873156:moneyline:home:na",
+      "market": "moneyline",
+      "side": "home",
+      "line": null,
+      "forecast": 0.5688,
+      "actual": 1,
+      "brier": 0.18593
+    },
+    {
+      "id": "401873156:moneyline:away:na",
+      "market": "moneyline",
+      "side": "away",
+      "line": null,
+      "forecast": 0.431,
+      "actual": 0,
+      "brier": 0.18576
+    },
+    {
+      "id": "401873156:spread:home:-13.5",
+      "market": "spread",
+      "side": "home",
+      "line": -13.5,
+      "forecast": 0.2637,
+      "actual": 0,
+      "brier": 0.06954
+    },
+    {
+      "id": "401873156:spread:away:13.5",
+      "market": "spread",
+      "side": "away",
+      "line": 13.5,
+      "forecast": 0.7363,
+      "actual": 1,
+      "brier": 0.06954
+    },
+    {
+      "id": "401873156:spread:home:-10.5",
+      "market": "spread",
+      "side": "home",
+      "line": -10.5,
+      "forecast": 0.3242,
+      "actual": 0,
+      "brier": 0.10511
+    },
+    {
+      "id": "401873156:spread:away:10.5",
+      "market": "spread",
+      "side": "away",
+      "line": 10.5,
+      "forecast": 0.6758,
+      "actual": 1,
+      "brier": 0.10511
+    },
+    {
+      "id": "401873156:spread:home:-7.5",
+      "market": "spread",
+      "side": "home",
+      "line": -7.5,
+      "forecast": 0.392,
+      "actual": 0,
+      "brier": 0.15366
+    },
+    {
+      "id": "401873156:spread:away:7.5",
+      "market": "spread",
+      "side": "away",
+      "line": 7.5,
+      "forecast": 0.608,
+      "actual": 1,
+      "brier": 0.15366
+    },
+    {
+      "id": "401873156:spread:home:-3.5",
+      "market": "spread",
+      "side": "home",
+      "line": -3.5,
+      "forecast": 0.4831,
+      "actual": 1,
+      "brier": 0.26719
+    },
+    {
+      "id": "401873156:spread:away:3.5",
+      "market": "spread",
+      "side": "away",
+      "line": 3.5,
+      "forecast": 0.5169,
+      "actual": 0,
+      "brier": 0.26719
+    },
+    {
+      "id": "401873156:spread:home:-0.5",
+      "market": "spread",
+      "side": "home",
+      "line": -0.5,
+      "forecast": 0.5688,
+      "actual": 1,
+      "brier": 0.18593
+    },
+    {
+      "id": "401873156:spread:away:0.5",
+      "market": "spread",
+      "side": "away",
+      "line": 0.5,
+      "forecast": 0.4312,
+      "actual": 0,
+      "brier": 0.18593
+    },
+    {
+      "id": "401873156:spread:home:0.5",
+      "market": "spread",
+      "side": "home",
+      "line": 0.5,
+      "forecast": 0.569,
+      "actual": 1,
+      "brier": 0.18576
+    },
+    {
+      "id": "401873156:spread:away:-0.5",
+      "market": "spread",
+      "side": "away",
+      "line": -0.5,
+      "forecast": 0.431,
+      "actual": 0,
+      "brier": 0.18576
+    },
+    {
+      "id": "401873156:spread:home:3.5",
+      "market": "spread",
+      "side": "home",
+      "line": 3.5,
+      "forecast": 0.647,
+      "actual": 1,
+      "brier": 0.12461
+    },
+    {
+      "id": "401873156:spread:away:-3.5",
+      "market": "spread",
+      "side": "away",
+      "line": -3.5,
+      "forecast": 0.353,
+      "actual": 0,
+      "brier": 0.12461
+    },
+    {
+      "id": "401873156:spread:home:7.5",
+      "market": "spread",
+      "side": "home",
+      "line": 7.5,
+      "forecast": 0.7295,
+      "actual": 1,
+      "brier": 0.07317
+    },
+    {
+      "id": "401873156:spread:away:-7.5",
+      "market": "spread",
+      "side": "away",
+      "line": -7.5,
+      "forecast": 0.2705,
+      "actual": 0,
+      "brier": 0.07317
+    },
+    {
+      "id": "401873156:spread:home:10.5",
+      "market": "spread",
+      "side": "home",
+      "line": 10.5,
+      "forecast": 0.7852,
+      "actual": 1,
+      "brier": 0.04614
+    },
+    {
+      "id": "401873156:spread:away:-10.5",
+      "market": "spread",
+      "side": "away",
+      "line": -10.5,
+      "forecast": 0.2148,
+      "actual": 0,
+      "brier": 0.04614
+    },
+    {
+      "id": "401873156:spread:home:13.5",
+      "market": "spread",
+      "side": "home",
+      "line": 13.5,
+      "forecast": 0.8339,
+      "actual": 1,
+      "brier": 0.02759
+    },
+    {
+      "id": "401873156:spread:away:-13.5",
+      "market": "spread",
+      "side": "away",
+      "line": -13.5,
+      "forecast": 0.1661,
+      "actual": 0,
+      "brier": 0.02759
+    },
+    {
+      "id": "401873156:total:over:30.5",
+      "market": "total",
+      "side": "over",
+      "line": 30.5,
+      "forecast": 0.796,
+      "actual": 1,
+      "brier": 0.04162
+    },
+    {
+      "id": "401873156:total:under:30.5",
+      "market": "total",
+      "side": "under",
+      "line": 30.5,
+      "forecast": 0.204,
+      "actual": 0,
+      "brier": 0.04162
+    },
+    {
+      "id": "401873156:total:over:35.5",
+      "market": "total",
+      "side": "over",
+      "line": 35.5,
+      "forecast": 0.7019,
+      "actual": 1,
+      "brier": 0.08886
+    },
+    {
+      "id": "401873156:total:under:35.5",
+      "market": "total",
+      "side": "under",
+      "line": 35.5,
+      "forecast": 0.2981,
+      "actual": 0,
+      "brier": 0.08886
+    },
+    {
+      "id": "401873156:total:over:40.5",
+      "market": "total",
+      "side": "over",
+      "line": 40.5,
+      "forecast": 0.5952,
+      "actual": 1,
+      "brier": 0.16386
+    },
+    {
+      "id": "401873156:total:under:40.5",
+      "market": "total",
+      "side": "under",
+      "line": 40.5,
+      "forecast": 0.4048,
+      "actual": 0,
+      "brier": 0.16386
+    },
+    {
+      "id": "401873156:total:over:45.5",
+      "market": "total",
+      "side": "over",
+      "line": 45.5,
+      "forecast": 0.4779,
+      "actual": 1,
+      "brier": 0.27259
+    },
+    {
+      "id": "401873156:total:under:45.5",
+      "market": "total",
+      "side": "under",
+      "line": 45.5,
+      "forecast": 0.5221,
+      "actual": 0,
+      "brier": 0.27259
+    },
+    {
+      "id": "401873156:total:over:50.5",
+      "market": "total",
+      "side": "over",
+      "line": 50.5,
+      "forecast": 0.3673,
+      "actual": 1,
+      "brier": 0.40031
+    },
+    {
+      "id": "401873156:total:under:50.5",
+      "market": "total",
+      "side": "under",
+      "line": 50.5,
+      "forecast": 0.6327,
+      "actual": 0,
+      "brier": 0.40031
+    },
+    {
+      "id": "401873156:total:over:55.5",
+      "market": "total",
+      "side": "over",
+      "line": 55.5,
+      "forecast": 0.2678,
+      "actual": 1,
+      "brier": 0.53612
+    },
+    {
+      "id": "401873156:total:under:55.5",
+      "market": "total",
+      "side": "under",
+      "line": 55.5,
+      "forecast": 0.7322,
+      "actual": 0,
+      "brier": 0.53612
+    },
+    {
+      "id": "401873156:total:over:60.5",
+      "market": "total",
+      "side": "over",
+      "line": 60.5,
+      "forecast": 0.1824,
+      "actual": 1,
+      "brier": 0.66847
+    },
+    {
+      "id": "401873156:total:under:60.5",
+      "market": "total",
+      "side": "under",
+      "line": 60.5,
+      "forecast": 0.8176,
+      "actual": 0,
+      "brier": 0.66847
+    }
+  ],
+  "playerPicks": []
+}
