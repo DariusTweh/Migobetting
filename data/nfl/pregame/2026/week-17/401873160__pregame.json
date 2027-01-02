@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "snapshotKind": "pregame",
+  "capturedAt": "2027-01-02T06:36:49.652Z",
+  "fetchedAt": "2027-01-02T06:36:49.640Z",
+  "kickoffAt": "2027-01-02T21:30Z",
+  "sourceUrl": "https://migobetting.vercel.app/api/nfl?eventId=401873160",
+  "workflowGitSha": "8d4356485b2ade66e6f8b41a858ad7d5bb7860d6",
+  "productionModelVersion": "migo-nfl-prop-research-v1+nflverse-usage-v2",
+  "game": {
+    "id": "401873160",
+    "kickoff": "2027-01-02T21:30Z",
+    "home": {
+      "id": "30",
+      "name": "Jacksonville Jaguars",
+      "abbreviation": "JAX",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+      "record": "11-4",
+      "score": 0
+    },
+    "away": {
+      "id": "28",
+      "name": "Washington Commanders",
+      "abbreviation": "WSH",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+      "record": "7-7-1",
+      "score": 0
+    },
+    "status": "scheduled",
+    "week": 17,
+    "season": 2026,
+    "statusLabel": "1/2 - 4:30 PM EST",
+    "spreadDetails": "JAX -6.5",
+    "overUnder": 43.5
+  },
+  "coverage": {
+    "completedGames": 0,
+    "playerLines": 0,
+    "homeHistory": 0,
+    "awayHistory": 0,
+    "note": "ESPN listed box scores only; snap/route, injury, weather and sportsbook feeds not connected."
+  },
+  "supplementalCoverage": {
+    "stats": "unavailable",
+    "snaps": "available",
+    "injuries": "available",
+    "statsRows": 0,
+    "snapsRows": 22413,
+    "injuryRows": 330,
+    "season": 2026,
+    "week": 17,
+    "attribution": "nflverse/nflverse-data (CC BY 4.0)",
+    "sourceWarnings": [
+      "stats: nflverse source larger than expected"
+    ],
+    "rosters": "available",
+    "schedules": "available",
+    "unavailableCount": 53,
+    "scoredGamesCount": 240
+  },
+  "unavailablePlayers": [],
+  "playerPicks": [],
+  "playerSimulation": {
+    "gameId": "401873160",
+    "modelVersion": "nfl-usage-opportunity-monte-carlo-v0.1",
+    "runs": 30000,
+    "seed": 2427397861,
+    "modelStatus": "UNCALIBRATED",
+    "inputSeason": 2026,
+    "inputWeek": 17,
+    "props": [],
+    "joint": null,
+    "assumptions": [
+      "Uses only regular-season weekly stat lines before the fixture week.",
+      "Shared pace and complementary pass/run scripts drive correlated team opportunities.",
+      "A team's pass attempts are distributed across modeled receivers and an untracked-other bucket; receptions and yards follow target draws.",
+      "A team's carry attempts are distributed across modeled rushers and an other bucket; quarterback passing yards equal modeled + untracked receiving yards.",
+      "Spread and total are bounded scenario inputs when provided, not independently validated signals."
+    ],
+    "limitations": [
+      "UNCALIBRATED: raw simulated hit rates must not be interpreted as verified true probabilities or fair sportsbook odds.",
+      "No verified game-day actives, routes, weather, red-zone targets, receiver TD allocation, or offensive line grades.",
+      "Zero/missing stat distinctions, changing roles and opponent defensive efficiency remain imperfect.",
+      "Sampling variance is not model uncertainty. Thirty thousand draws cannot fix biased assumptions."
+    ],
+    "status": "PASS",
+    "reason": "Insufficient verified team QB/pass/run/snap history or ambiguous QB usage."
+  },
+  "gameMarkets": {
+    "status": "READY",
+    "modelStatus": "UNCALIBRATED",
+    "runs": 30000,
+    "seed": 3801358039,
+    "home": "JAC",
+    "away": "WAS",
+    "homeProjected": 20.5,
+    "awayProjected": 16.9,
+    "totalProjected": 37.5,
+    "marginProjected": 3.6,
+    "injuryEffects": [
+      {
+        "team": "JAC",
+        "lostPoints": 2,
+        "players": []
+      },
+      {
+        "team": "WAS",
+        "lostPoints": 2,
+        "players": []
+      }
+    ],
+    "sampleGames": {
+      "home": 8,
+      "away": 8
+    },
+    "markets": [
+      {
+        "id": "401873160:moneyline:home:na",
+        "market": "moneyline",
+        "side": "home",
+        "line": null,
+        "label": "JAC moneyline",
+        "rawRate": 0.5842
+      },
+      {
+        "id": "401873160:moneyline:away:na",
+        "market": "moneyline",
+        "side": "away",
+        "line": null,
+        "label": "WAS moneyline",
+        "rawRate": 0.4156
+      },
+      {
+        "id": "401873160:spread:home:-13.5",
+        "market": "spread",
+        "side": "home",
+        "line": -13.5,
+        "label": "JAC -13.5",
+        "rawRate": 0.2725
+      },
+      {
+        "id": "401873160:spread:away:13.5",
+        "market": "spread",
+        "side": "away",
+        "line": 13.5,
+        "label": "WAS +13.5",
+        "rawRate": 0.7275
+      },
+      {
+        "id": "401873160:spread:home:-10.5",
+        "market": "spread",
+        "side": "home",
+        "line": -10.5,
+        "label": "JAC -10.5",
+        "rawRate": 0.3359
+      },
+      {
+        "id": "401873160:spread:away:10.5",
+        "market": "spread",
+        "side": "away",
+        "line": 10.5,
+        "label": "WAS +10.5",
+        "rawRate": 0.6641
+      },
+      {
+        "id": "401873160:spread:home:-7.5",
+        "market": "spread",
+        "side": "home",
+        "line": -7.5,
+        "label": "JAC -7.5",
+        "rawRate": 0.4029
+      },
+      {
+        "id": "401873160:spread:away:7.5",
+        "market": "spread",
+        "side": "away",
+        "line": 7.5,
+        "label": "WAS +7.5",
+        "rawRate": 0.5971
+      },
+      {
+        "id": "401873160:spread:home:-3.5",
+        "market": "spread",
+        "side": "home",
+        "line": -3.5,
+        "label": "JAC -3.5",
+        "rawRate": 0.4998
+      },
+      {
+        "id": "401873160:spread:away:3.5",
+        "market": "spread",
+        "side": "away",
+        "line": 3.5,
+        "label": "WAS +3.5",
+        "rawRate": 0.5002
+      },
+      {
+        "id": "401873160:spread:home:-0.5",
+        "market": "spread",
+        "side": "home",
+        "line": -0.5,
+        "label": "JAC -0.5",
+        "rawRate": 0.5842
+      },
+      {
+        "id": "401873160:spread:away:0.5",
+        "market": "spread",
+        "side": "away",
+        "line": 0.5,
+        "label": "WAS +0.5",
+        "rawRate": 0.4158
+      },
+      {
+        "id": "401873160:spread:home:0.5",
+        "market": "spread",
+        "side": "home",
+        "line": 0.5,
+        "label": "JAC +0.5",
+        "rawRate": 0.5844
+      },
+      {
+        "id": "401873160:spread:away:-0.5",
+        "market": "spread",
+        "side": "away",
+        "line": -0.5,
+        "label": "WAS -0.5",
+        "rawRate": 0.4156
+      },
+      {
+        "id": "401873160:spread:home:3.5",
+        "market": "spread",
+        "side": "home",
+        "line": 3.5,
+        "label": "JAC +3.5",
+        "rawRate": 0.6618
+      },
+      {
+        "id": "401873160:spread:away:-3.5",
+        "market": "spread",
+        "side": "away",
+        "line": -3.5,
+        "label": "WAS -3.5",
+        "rawRate": 0.3382
+      },
+      {
+        "id": "401873160:spread:home:7.5",
+        "market": "spread",
+        "side": "home",
+        "line": 7.5,
+        "label": "JAC +7.5",
+        "rawRate": 0.7461
+      },
+      {
+        "id": "401873160:spread:away:-7.5",
+        "market": "spread",
+        "side": "away",
+        "line": -7.5,
+        "label": "WAS -7.5",
+        "rawRate": 0.2539
+      },
+      {
+        "id": "401873160:spread:home:10.5",
+        "market": "spread",
+        "side": "home",
+        "line": 10.5,
+        "label": "JAC +10.5",
+        "rawRate": 0.8012
+      },
+      {
+        "id": "401873160:spread:away:-10.5",
+        "market": "spread",
+        "side": "away",
+        "line": -10.5,
+        "label": "WAS -10.5",
+        "rawRate": 0.1988
+      },
+      {
+        "id": "401873160:spread:home:13.5",
+        "market": "spread",
+        "side": "home",
+        "line": 13.5,
+        "label": "JAC +13.5",
+        "rawRate": 0.8515
+      },
+      {
+        "id": "401873160:spread:away:-13.5",
+        "market": "spread",
+        "side": "away",
+        "line": -13.5,
+        "label": "WAS -13.5",
+        "rawRate": 0.1485
+      },
+      {
+        "id": "401873160:total:over:30.5",
+        "market": "total",
+        "side": "over",
+        "line": 30.5,
+        "label": "Over 30.5",
+        "rawRate": 0.6707
+      },
+      {
+        "id": "401873160:total:under:30.5",
+        "market": "total",
+        "side": "under",
+        "line": 30.5,
+        "label": "Under 30.5",
+        "rawRate": 0.3293
+      },
+      {
+        "id": "401873160:total:over:35.5",
+        "market": "total",
+        "side": "over",
+        "line": 35.5,
+        "label": "Over 35.5",
+        "rawRate": 0.5542
+      },
+      {
+        "id": "401873160:total:under:35.5",
+        "market": "total",
+        "side": "under",
+        "line": 35.5,
+        "label": "Under 35.5",
+        "rawRate": 0.4458
+      },
+      {
+        "id": "401873160:total:over:40.5",
+        "market": "total",
+        "side": "over",
+        "line": 40.5,
+        "label": "Over 40.5",
+        "rawRate": 0.436
+      },
+      {
+        "id": "401873160:total:under:40.5",
+        "market": "total",
+        "side": "under",
+        "line": 40.5,
+        "label": "Under 40.5",
+        "rawRate": 0.564
+      },
+      {
+        "id": "401873160:total:over:45.5",
+        "market": "total",
+        "side": "over",
+        "line": 45.5,
+        "label": "Over 45.5",
+        "rawRate": 0.3263
+      },
+      {
+        "id": "401873160:total:under:45.5",
+        "market": "total",
+        "side": "under",
+        "line": 45.5,
+        "label": "Under 45.5",
+        "rawRate": 0.6737
+      },
+      {
+        "id": "401873160:total:over:50.5",
+        "market": "total",
+        "side": "over",
+        "line": 50.5,
+        "label": "Over 50.5",
+        "rawRate": 0.2306
+      },
+      {
+        "id": "401873160:total:under:50.5",
+        "market": "total",
+        "side": "under",
+        "line": 50.5,
+        "label": "Under 50.5",
+        "rawRate": 0.7694
+      },
+      {
+        "id": "401873160:total:over:55.5",
+        "market": "total",
+        "side": "over",
+        "line": 55.5,
+        "label": "Over 55.5",
+        "rawRate": 0.1509
+      },
+      {
+        "id": "401873160:total:under:55.5",
+        "market": "total",
+        "side": "under",
+        "line": 55.5,
+        "label": "Under 55.5",
+        "rawRate": 0.8491
+      },
+      {
+        "id": "401873160:total:over:60.5",
+        "market": "total",
+        "side": "over",
+        "line": 60.5,
+        "label": "Over 60.5",
+        "rawRate": 0.0943
+      },
+      {
+        "id": "401873160:total:under:60.5",
+        "market": "total",
+        "side": "under",
+        "line": 60.5,
+        "label": "Under 60.5",
+        "rawRate": 0.9057
+      }
+    ],
+    "notes": [
+      "Historical score-driven team model. Current opponent form and home-field are weighted research inputs.",
+      "Shared game-pace shocks link wins, margins and totals; no independent multiplication of market probabilities.",
+      "Tied simulated scores are usually resolved by an uncalibrated overtime heuristic; rare ties remain.",
+      "Absence adjustments are heuristic; player replacements and game-day activations are not verified.",
+      "Uncalibrated raw frequencies are not fair odds, BetMGM prices, or verified betting edges.",
+      "Quarterback replacement is not confirmed by recent starts; model uses wider score uncertainty and conservative team-score adjustment. This is NOT a verified starter forecast."
+    ],
+    "trainedScores": {
+      "version": "nfl-score-regression-trained-v1",
+      "status": "TRAINED",
+      "trainingGames": 800,
+      "latestSeason": 2026,
+      "latestWeek": 16,
+      "leaguePointsPerTeam": 22.63,
+      "recencyWeight": 0.75,
+      "homeAdvantage": 1,
+      "scoreResidualStd": 9.52,
+      "sharedScoreStd": 2.01,
+      "notes": [
+        "Fit recency shrinkage, home edge, league points and residual variance to actual earlier-season games.",
+        "Chronological examples exclude the target week; prior completed weeks may update the live training set.",
+        "Training fit does NOT establish calibrated ML/spread/total outcome probabilities."
+      ]
+    },
+    "quarterbacks": {
+      "home": {
+        "team": "JAC",
+        "week": 17,
+        "currentId": null,
+        "currentName": null,
+        "observedStarts": 0,
+        "latestGameWeek": null,
+        "historicalLeaderId": null,
+        "status": "NO_TEAM_QB_HISTORY",
+        "sampleGames": 0
+      },
+      "away": {
+        "team": "WAS",
+        "week": 17,
+        "currentId": null,
+        "currentName": null,
+        "observedStarts": 0,
+        "latestGameWeek": null,
+        "historicalLeaderId": null,
+        "status": "NO_TEAM_QB_HISTORY",
+        "sampleGames": 0
+      }
+    },
+    "projectionQuality": "LIMITED_QB"
+  },
+  "sharedDraws": false,
+  "archiveHash": "88bb069cf0eea1fe30247975760f2280347db4ca7d73e7508a320127a7ae525c"
+}
